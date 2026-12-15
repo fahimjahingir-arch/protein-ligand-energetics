@@ -1,0 +1,19 @@
+# M0 feasibility gate. Paths point outside the repository: the Psi4 and TensorFlow
+# environments are ~3.5 GB together and the AP-Net source is 33 MB, so none of it is
+# committed. Both interpreters are reached through WSL, because Psi4 has no Windows build.
+use_wsl: true
+psi4_python: /home/fahimresearch/githero/b3/envs/psi4/bin/python
+apnet_python: /home/fahimresearch/githero/b3/envs/apnet/bin/python
+apnet_repo: /mnt/c/Users/Fahim/AppData/Local/GITHERO/data/protein-ligand-energetics/raw/src/zachglick-AP-Net-e477fff
+scratch_dir: /tmp
+dataset: s66x8
+
+# Dimers recomputed locally and compared against their published labels. Chosen to span the
+# size range rather than to be easy: row 0 is the 6-atom water dimer at 0.9x equilibrium
+# separation, 150 a 17-atom methanol-pyridine pair at 1.5x, 264 the 34-atom pentane dimer,
+# which is the largest in s66x8 and the one dominated by dispersion.
+crosscheck_rows: [0, 150, 264]
+
+threads: 12
+psi4_timeout: 7200
+hours_per_run: 2.0

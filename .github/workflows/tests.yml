@@ -1,0 +1,21 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      # The gate's probes are not run here: Psi4 and TensorFlow are several GB and live
+      # outside the repository. What CI covers is the interpretation layer - the thresholds,
+      # the verdicts and the decision rule - on recorded payloads.
+      - run: pip install -e ".[dev]"
+      - run: pytest -q

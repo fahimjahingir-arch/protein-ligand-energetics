@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plenergetics"
+version = "0.1.0"
+description = "How well do pretrained AP-Net interaction energies match SAPT0 references across dimer types and distances?"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "fahimjahingir-arch" }]
+requires-python = ">=3.10"
+# The gate itself needs almost nothing: it shells out to the Psi4 and TensorFlow
+# environments rather than importing them, which is what lets the tests run in CI.
+dependencies = ["pyyaml"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+plenergetics = ["probe_scripts/*.py"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
