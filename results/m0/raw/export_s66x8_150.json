@@ -1,0 +1,17 @@
+{
+  "pickle": "/mnt/c/Users/Fahim/AppData/Local/GITHERO/data/protein-ligand-energetics/raw/src/zachglick-AP-Net-e477fff/datasets/s66x8/dimers.pkl",
+  "row": 150,
+  "n_atoms": 17,
+  "label_kcal_mol": {
+    "total": -3.478065866203353,
+    "elst": -2.931591848063104,
+    "exch": 0.4070868451176977,
+    "ind": -0.34120003680860583,
+    "disp": -0.6123608264493408
+  },
+  "dimer_name": "MeOHPyridine",
+  "separation": "150",
+  "file": "2849_19MeOHPyridine150",
+  "ok": true,
+  "_seconds": 1.98
+}

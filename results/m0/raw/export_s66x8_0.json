@@ -1,0 +1,17 @@
+{
+  "pickle": "/mnt/c/Users/Fahim/AppData/Local/GITHERO/data/protein-ligand-energetics/raw/src/zachglick-AP-Net-e477fff/datasets/s66x8/dimers.pkl",
+  "row": 0,
+  "n_atoms": 6,
+  "label_kcal_mol": {
+    "total": -4.801300162776666,
+    "elst": -11.255084483060621,
+    "exch": 11.536141383741818,
+    "ind": -3.30611954697878,
+    "disp": -1.776237516479084
+  },
+  "dimer_name": "WaterWater",
+  "separation": "090",
+  "file": "2699_01WaterWater090",
+  "ok": true,
+  "_seconds": 1.76
+}

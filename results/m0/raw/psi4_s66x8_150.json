@@ -1,0 +1,17 @@
+{
+  "geometry": "file:/tmp/dimer_s66x8_150.psi4",
+  "basis": "jun-cc-pvdz",
+  "threads": 12,
+  "psi4_version": "1.11",
+  "n_atoms": 17,
+  "seconds": 82.61,
+  "kcal_mol": {
+    "elst": -2.9326677057236736,
+    "exch": 0.40529014332548724,
+    "ind": -0.33832732745571675,
+    "disp": -0.6130576819319945,
+    "total": -3.478762571785897
+  },
+  "ok": true,
+  "_seconds": 86.88
+}

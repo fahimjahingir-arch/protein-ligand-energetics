@@ -1,0 +1,81 @@
+{
+  "tolerances": {
+    "total": 0.05,
+    "component": 0.1
+  },
+  "rows": [
+    {
+      "dimer_name": "WaterWater",
+      "separation": "090",
+      "row": 0,
+      "n_atoms": 6,
+      "elst_error": -0.0005788786835374538,
+      "exch_error": -0.014966386535103737,
+      "ind_error": 0.015545315741553267,
+      "disp_error": -0.0010301326718606951,
+      "total_error": -0.0010300821489508394,
+      "max_abs_component_error": 0.015545315741553267,
+      "local_total": -4.802330244925617,
+      "published_total": -4.801300162776666,
+      "seconds": 30.63
+    },
+    {
+      "dimer_name": "MeOHPyridine",
+      "separation": "150",
+      "row": 150,
+      "n_atoms": 17,
+      "elst_error": -0.0010758576605698345,
+      "exch_error": -0.0017967017922104755,
+      "ind_error": 0.00287270935288908,
+      "disp_error": -0.0006968554826537465,
+      "total_error": -0.0006967055825439772,
+      "max_abs_component_error": 0.00287270935288908,
+      "local_total": -3.478762571785897,
+      "published_total": -3.478065866203353,
+      "seconds": 82.61
+    },
+    {
+      "dimer_name": "PentanePentane",
+      "separation": "090",
+      "row": 264,
+      "n_atoms": 34,
+      "elst_error": 0.003511895148272881,
+      "exch_error": -0.06432493939629147,
+      "ind_error": 0.06081291415857826,
+      "disp_error": -0.012414195280356921,
+      "total_error": -0.01241432536979803,
+      "max_abs_component_error": 0.06432493939629147,
+      "local_total": -0.9001328922050841,
+      "published_total": -0.887718566835286,
+      "seconds": 239.4
+    }
+  ],
+  "budget": {
+    "n_measured": 3,
+    "measured": [
+      {
+        "row": 0,
+        "n_atoms": 6,
+        "dimer_name": "WaterWater",
+        "seconds": 30.63
+      },
+      {
+        "row": 150,
+        "n_atoms": 17,
+        "dimer_name": "MeOHPyridine",
+        "seconds": 82.61
+      },
+      {
+        "row": 264,
+        "n_atoms": 34,
+        "dimer_name": "PentanePentane",
+        "seconds": 239.4
+      }
+    ],
+    "mean_seconds": 117.5,
+    "max_seconds": 239.4,
+    "full_dataset_hours": 17.2,
+    "dimers_per_run": 61,
+    "hours_per_run": 2.0
+  }
+}

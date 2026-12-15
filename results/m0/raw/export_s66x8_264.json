@@ -1,0 +1,17 @@
+{
+  "pickle": "/mnt/c/Users/Fahim/AppData/Local/GITHERO/data/protein-ligand-energetics/raw/src/zachglick-AP-Net-e477fff/datasets/s66x8/dimers.pkl",
+  "row": 264,
+  "n_atoms": 34,
+  "label_kcal_mol": {
+    "total": -0.887718566835286,
+    "elst": -3.990833029004993,
+    "exch": 13.089758877556026,
+    "ind": -1.1469160064293908,
+    "disp": -8.839728408956928
+  },
+  "dimer_name": "PentanePentane",
+  "separation": "090",
+  "file": "2963_34PentanePentane090",
+  "ok": true,
+  "_seconds": 2.03
+}

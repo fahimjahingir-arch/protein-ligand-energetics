@@ -1,0 +1,17 @@
+{
+  "geometry": "water_dimer",
+  "basis": "jun-cc-pvdz",
+  "threads": 12,
+  "psi4_version": "1.11",
+  "n_atoms": 6,
+  "seconds": 23.33,
+  "kcal_mol": {
+    "elst": -8.833582656065307,
+    "exch": 7.131975354171232,
+    "ind": -2.109830964809317,
+    "disp": -1.273315327037634,
+    "total": -5.084753593741027
+  },
+  "ok": true,
+  "_seconds": 27.28
+}

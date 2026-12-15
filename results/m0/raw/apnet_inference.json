@@ -1,0 +1,52 @@
+{
+  "repo": "/mnt/c/Users/Fahim/AppData/Local/GITHERO/data/protein-ligand-energetics/raw/src/zachglick-AP-Net-e477fff",
+  "dataset": "s66x8",
+  "tensorflow": "2.15.1",
+  "keras": "2.15.0",
+  "n_model_files": 32,
+  "load_seconds": 0.67,
+  "loaded_model": "Disp_paper1",
+  "n_parameters": 107029,
+  "input_shapes": [
+    [
+      null,
+      7
+    ],
+    [
+      null,
+      7
+    ],
+    [
+      null,
+      2
+    ],
+    [
+      null,
+      43,
+      6
+    ],
+    [
+      null,
+      43,
+      6
+    ],
+    [
+      null,
+      21,
+      6
+    ],
+    [
+      null,
+      21,
+      6
+    ]
+  ],
+  "predict_seconds": 0.48,
+  "prediction_shape": [
+    1,
+    1
+  ],
+  "prediction_finite": true,
+  "ok": true,
+  "_seconds": 9.77
+}
