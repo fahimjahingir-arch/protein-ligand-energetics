@@ -1,5 +1,7 @@
 # Protein-ligand interaction energetics: a feasibility-gated benchmark
 
+[![tests](https://github.com/fahimjahingir-arch/protein-ligand-energetics/actions/workflows/tests.yml/badge.svg)](https://github.com/fahimjahingir-arch/protein-ligand-energetics/actions/workflows/tests.yml)
+
 **Question:** how well do pretrained [AP-Net](https://github.com/zachglick/AP-Net) interaction
 energies match SAPT0/jun-cc-pVDZ references across dimer types and separations - in total, and
 component by component?
