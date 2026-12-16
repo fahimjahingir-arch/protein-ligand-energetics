@@ -3,255 +3,291 @@
   "files": [
     {
       "role": "apnet_tarball",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\apnet.tar.gz",
+      "path": "apnet.tar.gz",
       "bytes": 33559895,
       "sha256": "b0dc0e28fd3a4a82f9e0776e360cf27c2dea9e4fc1ed545bb268233a8fb9d2c6",
-      "exists": true
+      "exists": true,
+      "root": "download_dir"
     },
     {
       "role": "s66x8_pickle",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\datasets\\s66x8\\dimers.pkl",
+      "path": "datasets/s66x8/dimers.pkl",
       "bytes": 458105,
       "sha256": "16d84d7cc6f20463ad0efb826c53526fad658b3d452643d2d647a8bd67aebfad",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
       "role": "novelty_table",
-      "path": "results\\m1\\overlap_per_dimer.csv",
+      "path": "results/m1/overlap_per_dimer.csv",
       "bytes": 66149,
       "sha256": "2cfa09736df08b37c868f4f6576471da7b341632cda2a48732605c0d339a44f6",
-      "exists": true
+      "exists": true,
+      "root": "this_repo"
     },
     {
       "role": "overlap_summary",
-      "path": "results\\m1\\overlap_summary.json",
+      "path": "results/m1/overlap_summary.json",
       "bytes": 4677,
       "sha256": "cb8047dd80d8de9e5c0594e4c8c1de0b23460c1a7fb1ae1bdcf6af8a3c0dfbb7",
-      "exists": true
+      "exists": true,
+      "root": "this_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Disp_paper1\\model.h5",
+      "role": "weights/Disp_paper1",
+      "path": "models/Disp_paper1/model.h5",
       "bytes": 909496,
       "sha256": "16601465cc8f0026eed4e03360e1d73fe5733fe196b250aa645cc6ff1bd757ac",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Disp_paper2\\model.h5",
+      "role": "weights/Disp_paper2",
+      "path": "models/Disp_paper2/model.h5",
       "bytes": 909496,
       "sha256": "801e247392f469215962011bddab29d2cea7f0e346702663b37a5d7a9bef4829",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Disp_paper3\\model.h5",
+      "role": "weights/Disp_paper3",
+      "path": "models/Disp_paper3/model.h5",
       "bytes": 909496,
       "sha256": "89ba8338e38b665aada4b61986e06d09e036976cf65aff8983678892a54a38e9",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Disp_paper4\\model.h5",
+      "role": "weights/Disp_paper4",
+      "path": "models/Disp_paper4/model.h5",
       "bytes": 909496,
       "sha256": "b6515125efea6f5bf0b5844e250810fe496ce4e454d390620205d58cad4f0a11",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Disp_paper5\\model.h5",
+      "role": "weights/Disp_paper5",
+      "path": "models/Disp_paper5/model.h5",
       "bytes": 909496,
       "sha256": "a428a80726f6ef29adfd415991f2a67e0fd4f4291c3887a66a29e960beff37bd",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Disp_paper6\\model.h5",
+      "role": "weights/Disp_paper6",
+      "path": "models/Disp_paper6/model.h5",
       "bytes": 909496,
       "sha256": "8a3854bfebae4ba9e3ab3549eeb4c93c06a74b2222d1ce61a6d063c075b9079d",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Disp_paper7\\model.h5",
+      "role": "weights/Disp_paper7",
+      "path": "models/Disp_paper7/model.h5",
       "bytes": 909496,
       "sha256": "a80c03c5da692a80f1d78074cc7bc423a56b8674085d65f9faff62e56f32a51d",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Disp_paper8\\model.h5",
+      "role": "weights/Disp_paper8",
+      "path": "models/Disp_paper8/model.h5",
       "bytes": 909496,
       "sha256": "90ddef42a37ffe5430ccfc8886798c03b2161b2c8f5ce066efb255b3fabba28e",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Elst_paper1\\model.h5",
+      "role": "weights/Elst_paper1",
+      "path": "models/Elst_paper1/model.h5",
       "bytes": 909496,
       "sha256": "eed14698c1b4e5b3dec22c48b35bd64ac6cf52c95240dcc174a8e72ec9ef88f4",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Elst_paper2\\model.h5",
+      "role": "weights/Elst_paper2",
+      "path": "models/Elst_paper2/model.h5",
       "bytes": 909496,
       "sha256": "5a02fdb15dfe860fa6c4c6c19294029d32974859c36e39918ac9dd501f3c0c01",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Elst_paper3\\model.h5",
+      "role": "weights/Elst_paper3",
+      "path": "models/Elst_paper3/model.h5",
       "bytes": 909496,
       "sha256": "625ee12adc30d4e4cde139993bc56bc034a334b40bc9a8123adefc327518707c",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Elst_paper4\\model.h5",
+      "role": "weights/Elst_paper4",
+      "path": "models/Elst_paper4/model.h5",
       "bytes": 909496,
       "sha256": "7e5755eb9b469ef968618787904393b033b88f1df3236f3e8625f79afcecdb8c",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Elst_paper5\\model.h5",
+      "role": "weights/Elst_paper5",
+      "path": "models/Elst_paper5/model.h5",
       "bytes": 909496,
       "sha256": "bb9bc4b369c8aa793d5db5ad853c1f9e7f1c637633953f7f7b2cf65f41ea78b8",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Elst_paper6\\model.h5",
+      "role": "weights/Elst_paper6",
+      "path": "models/Elst_paper6/model.h5",
       "bytes": 909496,
       "sha256": "4eea4d4199936880f9cc724336451bb73a3a5b74a27d49dcd5aec7f58a40c6a1",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Elst_paper7\\model.h5",
+      "role": "weights/Elst_paper7",
+      "path": "models/Elst_paper7/model.h5",
       "bytes": 909496,
       "sha256": "58cabbbb62bb80dbeb3dce6b40d882d22e47bbdd5a127f080f62cb26ec401289",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Elst_paper8\\model.h5",
+      "role": "weights/Elst_paper8",
+      "path": "models/Elst_paper8/model.h5",
       "bytes": 909496,
       "sha256": "d9b8a4e8cef5ae4878c3fb04bcbfb08196eb9be8c38982a102a30907b18df793",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Exch_paper1\\model.h5",
+      "role": "weights/Exch_paper1",
+      "path": "models/Exch_paper1/model.h5",
       "bytes": 909496,
       "sha256": "6c62e03e9de4819dfa919f5c0e6163d22de1ef4137fda59f8cbd8af947796408",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Exch_paper2\\model.h5",
+      "role": "weights/Exch_paper2",
+      "path": "models/Exch_paper2/model.h5",
       "bytes": 909496,
       "sha256": "e74602bdee8b09313926284e1402bb0aa9874f228d993337f6fdf3fa5c58413c",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Exch_paper3\\model.h5",
+      "role": "weights/Exch_paper3",
+      "path": "models/Exch_paper3/model.h5",
       "bytes": 909496,
       "sha256": "8601fa8493de1bc963aa4be7ad5e1913a8ac6927c428106271d10ad8c0845447",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Exch_paper4\\model.h5",
+      "role": "weights/Exch_paper4",
+      "path": "models/Exch_paper4/model.h5",
       "bytes": 909496,
       "sha256": "28f91a4123059a17695eb256015b3661e5b7aa849f11fa1d37aeecdb7ecfc168",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Exch_paper5\\model.h5",
+      "role": "weights/Exch_paper5",
+      "path": "models/Exch_paper5/model.h5",
       "bytes": 909496,
       "sha256": "c671c32626fc445fdd64a741d6598515f160fb58b2ffeb65db851988ccdb3ae3",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Exch_paper6\\model.h5",
+      "role": "weights/Exch_paper6",
+      "path": "models/Exch_paper6/model.h5",
       "bytes": 909496,
       "sha256": "472380a9fdac0e889f75801d0c947aece094c7f5b26d9eb3da1a3438a3dfe84d",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Exch_paper7\\model.h5",
+      "role": "weights/Exch_paper7",
+      "path": "models/Exch_paper7/model.h5",
       "bytes": 909496,
       "sha256": "716fee88ab27b6f49d003d9a1f71b23b71e61dc2793a904ec75843869482734e",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Exch_paper8\\model.h5",
+      "role": "weights/Exch_paper8",
+      "path": "models/Exch_paper8/model.h5",
       "bytes": 909496,
       "sha256": "9407d0f05ed178dbfd11cd6cb4f807fdfece08a4d53e68d159192536cc14c18f",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Ind_paper1\\model.h5",
+      "role": "weights/Ind_paper1",
+      "path": "models/Ind_paper1/model.h5",
       "bytes": 909496,
       "sha256": "c4b5af13f1eeac686c0fa5515d189f598b515e50efcb7a592eae208f5fef4f9e",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Ind_paper2\\model.h5",
+      "role": "weights/Ind_paper2",
+      "path": "models/Ind_paper2/model.h5",
       "bytes": 909496,
       "sha256": "15cdc3d52523ed9fda92a386a6b0bef25b1989adc7b5fc7353e2bf4f07261a9d",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Ind_paper3\\model.h5",
+      "role": "weights/Ind_paper3",
+      "path": "models/Ind_paper3/model.h5",
       "bytes": 909496,
       "sha256": "3a8d8f437d770b2ed9ecf4ea3faf178ab35811e6fa6fda95e0cf8bb32074680e",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Ind_paper4\\model.h5",
+      "role": "weights/Ind_paper4",
+      "path": "models/Ind_paper4/model.h5",
       "bytes": 909496,
       "sha256": "c731a287d95d51ae59172ffbac5d19cdfe09614cda21ae569741b4fba281389b",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Ind_paper5\\model.h5",
+      "role": "weights/Ind_paper5",
+      "path": "models/Ind_paper5/model.h5",
       "bytes": 909496,
       "sha256": "643ba6b6b0b4efb43d7f8938707a3f86546b7bb7dfe3f0bf023754819c74cd6e",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Ind_paper6\\model.h5",
+      "role": "weights/Ind_paper6",
+      "path": "models/Ind_paper6/model.h5",
       "bytes": 909496,
       "sha256": "43407fe0025511306d28745bd4434c0b029cbe7f7d227dd5f32f77c07f5d1d3e",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Ind_paper7\\model.h5",
+      "role": "weights/Ind_paper7",
+      "path": "models/Ind_paper7/model.h5",
       "bytes": 909496,
       "sha256": "36e6ba2d4fc0ffffd5d74efaa766e860e1cbf78610bb08c139ee9e51e31a555c",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     },
     {
-      "role": "weights/model.h5",
-      "path": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\models\\Ind_paper8\\model.h5",
+      "role": "weights/Ind_paper8",
+      "path": "models/Ind_paper8/model.h5",
       "bytes": 909496,
       "sha256": "963aa958b8d317d05e7ad76b5c7e6a59a4a83905f7d1958d290256458e096f0d",
-      "exists": true
+      "exists": true,
+      "root": "apnet_repo"
     }
   ],
   "checksum_checks": {
@@ -275,7 +311,162 @@
       "expected": "",
       "got": "cb8047dd80d8de9e5c0594e4c8c1de0b23460c1a7fb1ae1bdcf6af8a3c0dfbb7"
     },
-    "weights/model.h5": {
+    "weights/Disp_paper1": {
+      "status": "unverified",
+      "expected": "",
+      "got": "16601465cc8f0026eed4e03360e1d73fe5733fe196b250aa645cc6ff1bd757ac"
+    },
+    "weights/Disp_paper2": {
+      "status": "unverified",
+      "expected": "",
+      "got": "801e247392f469215962011bddab29d2cea7f0e346702663b37a5d7a9bef4829"
+    },
+    "weights/Disp_paper3": {
+      "status": "unverified",
+      "expected": "",
+      "got": "89ba8338e38b665aada4b61986e06d09e036976cf65aff8983678892a54a38e9"
+    },
+    "weights/Disp_paper4": {
+      "status": "unverified",
+      "expected": "",
+      "got": "b6515125efea6f5bf0b5844e250810fe496ce4e454d390620205d58cad4f0a11"
+    },
+    "weights/Disp_paper5": {
+      "status": "unverified",
+      "expected": "",
+      "got": "a428a80726f6ef29adfd415991f2a67e0fd4f4291c3887a66a29e960beff37bd"
+    },
+    "weights/Disp_paper6": {
+      "status": "unverified",
+      "expected": "",
+      "got": "8a3854bfebae4ba9e3ab3549eeb4c93c06a74b2222d1ce61a6d063c075b9079d"
+    },
+    "weights/Disp_paper7": {
+      "status": "unverified",
+      "expected": "",
+      "got": "a80c03c5da692a80f1d78074cc7bc423a56b8674085d65f9faff62e56f32a51d"
+    },
+    "weights/Disp_paper8": {
+      "status": "unverified",
+      "expected": "",
+      "got": "90ddef42a37ffe5430ccfc8886798c03b2161b2c8f5ce066efb255b3fabba28e"
+    },
+    "weights/Elst_paper1": {
+      "status": "unverified",
+      "expected": "",
+      "got": "eed14698c1b4e5b3dec22c48b35bd64ac6cf52c95240dcc174a8e72ec9ef88f4"
+    },
+    "weights/Elst_paper2": {
+      "status": "unverified",
+      "expected": "",
+      "got": "5a02fdb15dfe860fa6c4c6c19294029d32974859c36e39918ac9dd501f3c0c01"
+    },
+    "weights/Elst_paper3": {
+      "status": "unverified",
+      "expected": "",
+      "got": "625ee12adc30d4e4cde139993bc56bc034a334b40bc9a8123adefc327518707c"
+    },
+    "weights/Elst_paper4": {
+      "status": "unverified",
+      "expected": "",
+      "got": "7e5755eb9b469ef968618787904393b033b88f1df3236f3e8625f79afcecdb8c"
+    },
+    "weights/Elst_paper5": {
+      "status": "unverified",
+      "expected": "",
+      "got": "bb9bc4b369c8aa793d5db5ad853c1f9e7f1c637633953f7f7b2cf65f41ea78b8"
+    },
+    "weights/Elst_paper6": {
+      "status": "unverified",
+      "expected": "",
+      "got": "4eea4d4199936880f9cc724336451bb73a3a5b74a27d49dcd5aec7f58a40c6a1"
+    },
+    "weights/Elst_paper7": {
+      "status": "unverified",
+      "expected": "",
+      "got": "58cabbbb62bb80dbeb3dce6b40d882d22e47bbdd5a127f080f62cb26ec401289"
+    },
+    "weights/Elst_paper8": {
+      "status": "unverified",
+      "expected": "",
+      "got": "d9b8a4e8cef5ae4878c3fb04bcbfb08196eb9be8c38982a102a30907b18df793"
+    },
+    "weights/Exch_paper1": {
+      "status": "unverified",
+      "expected": "",
+      "got": "6c62e03e9de4819dfa919f5c0e6163d22de1ef4137fda59f8cbd8af947796408"
+    },
+    "weights/Exch_paper2": {
+      "status": "unverified",
+      "expected": "",
+      "got": "e74602bdee8b09313926284e1402bb0aa9874f228d993337f6fdf3fa5c58413c"
+    },
+    "weights/Exch_paper3": {
+      "status": "unverified",
+      "expected": "",
+      "got": "8601fa8493de1bc963aa4be7ad5e1913a8ac6927c428106271d10ad8c0845447"
+    },
+    "weights/Exch_paper4": {
+      "status": "unverified",
+      "expected": "",
+      "got": "28f91a4123059a17695eb256015b3661e5b7aa849f11fa1d37aeecdb7ecfc168"
+    },
+    "weights/Exch_paper5": {
+      "status": "unverified",
+      "expected": "",
+      "got": "c671c32626fc445fdd64a741d6598515f160fb58b2ffeb65db851988ccdb3ae3"
+    },
+    "weights/Exch_paper6": {
+      "status": "unverified",
+      "expected": "",
+      "got": "472380a9fdac0e889f75801d0c947aece094c7f5b26d9eb3da1a3438a3dfe84d"
+    },
+    "weights/Exch_paper7": {
+      "status": "unverified",
+      "expected": "",
+      "got": "716fee88ab27b6f49d003d9a1f71b23b71e61dc2793a904ec75843869482734e"
+    },
+    "weights/Exch_paper8": {
+      "status": "unverified",
+      "expected": "",
+      "got": "9407d0f05ed178dbfd11cd6cb4f807fdfece08a4d53e68d159192536cc14c18f"
+    },
+    "weights/Ind_paper1": {
+      "status": "unverified",
+      "expected": "",
+      "got": "c4b5af13f1eeac686c0fa5515d189f598b515e50efcb7a592eae208f5fef4f9e"
+    },
+    "weights/Ind_paper2": {
+      "status": "unverified",
+      "expected": "",
+      "got": "15cdc3d52523ed9fda92a386a6b0bef25b1989adc7b5fc7353e2bf4f07261a9d"
+    },
+    "weights/Ind_paper3": {
+      "status": "unverified",
+      "expected": "",
+      "got": "3a8d8f437d770b2ed9ecf4ea3faf178ab35811e6fa6fda95e0cf8bb32074680e"
+    },
+    "weights/Ind_paper4": {
+      "status": "unverified",
+      "expected": "",
+      "got": "c731a287d95d51ae59172ffbac5d19cdfe09614cda21ae569741b4fba281389b"
+    },
+    "weights/Ind_paper5": {
+      "status": "unverified",
+      "expected": "",
+      "got": "643ba6b6b0b4efb43d7f8938707a3f86546b7bb7dfe3f0bf023754819c74cd6e"
+    },
+    "weights/Ind_paper6": {
+      "status": "unverified",
+      "expected": "",
+      "got": "43407fe0025511306d28745bd4434c0b029cbe7f7d227dd5f32f77c07f5d1d3e"
+    },
+    "weights/Ind_paper7": {
+      "status": "unverified",
+      "expected": "",
+      "got": "36e6ba2d4fc0ffffd5d74efaa766e860e1cbf78610bb08c139ee9e51e31a555c"
+    },
+    "weights/Ind_paper8": {
       "status": "unverified",
       "expected": "",
       "got": "963aa958b8d317d05e7ad76b5c7e6a59a4a83905f7d1958d290256458e096f0d"
@@ -286,7 +477,38 @@
     "novelty_table",
     "overlap_summary",
     "s66x8_pickle",
-    "weights/model.h5"
+    "weights/Disp_paper1",
+    "weights/Disp_paper2",
+    "weights/Disp_paper3",
+    "weights/Disp_paper4",
+    "weights/Disp_paper5",
+    "weights/Disp_paper6",
+    "weights/Disp_paper7",
+    "weights/Disp_paper8",
+    "weights/Elst_paper1",
+    "weights/Elst_paper2",
+    "weights/Elst_paper3",
+    "weights/Elst_paper4",
+    "weights/Elst_paper5",
+    "weights/Elst_paper6",
+    "weights/Elst_paper7",
+    "weights/Elst_paper8",
+    "weights/Exch_paper1",
+    "weights/Exch_paper2",
+    "weights/Exch_paper3",
+    "weights/Exch_paper4",
+    "weights/Exch_paper5",
+    "weights/Exch_paper6",
+    "weights/Exch_paper7",
+    "weights/Exch_paper8",
+    "weights/Ind_paper1",
+    "weights/Ind_paper2",
+    "weights/Ind_paper3",
+    "weights/Ind_paper4",
+    "weights/Ind_paper5",
+    "weights/Ind_paper6",
+    "weights/Ind_paper7",
+    "weights/Ind_paper8"
   ],
   "environment": {
     "python": "3.13.7",

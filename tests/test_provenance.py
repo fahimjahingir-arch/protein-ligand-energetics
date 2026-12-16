@@ -82,3 +82,35 @@ class TestManifest:
     def test_the_manifest_serialises(self, sample):
         m = P.manifest([P.FileRecord.of("pickle", sample)], notes="downloaded at run time")
         assert json.loads(json.dumps(m))["notes"] == "downloaded at run time"
+
+class TestPathsAreRelative:
+    def test_a_path_under_its_root_is_stored_relative(self, tmp_path):
+        """An absolute path would publish whoever ran it, and mean nothing elsewhere."""
+        root = tmp_path / "apnet"
+        (root / "datasets" / "s66x8").mkdir(parents=True)
+        f = root / "datasets" / "s66x8" / "dimers.pkl"
+        f.write_bytes(TEXT)
+        r = P.FileRecord.of("pickle", f, root=root, root_label="apnet_repo")
+        assert r.path == "datasets/s66x8/dimers.pkl"
+        assert r.root == "apnet_repo"
+
+    def test_a_path_outside_its_declared_root_says_so(self, tmp_path):
+        """Falling back to the absolute path would leak the layout silently."""
+        root = tmp_path / "apnet"
+        root.mkdir()
+        other = tmp_path / "elsewhere.pkl"
+        other.write_bytes(TEXT)
+        r = P.FileRecord.of("pickle", other, root=root, root_label="apnet_repo")
+        assert r.path == "<outside apnet_repo>/elsewhere.pkl"
+        assert str(tmp_path) not in r.path
+
+    def test_no_root_keeps_the_path_as_given(self, sample):
+        r = P.FileRecord.of("input", sample)
+        assert r.path == str(sample) and r.root == ""
+
+    def test_a_missing_file_under_a_root_is_still_relative(self, tmp_path):
+        root = tmp_path / "apnet"
+        (root / "models").mkdir(parents=True)
+        r = P.FileRecord.of("weights", root / "models" / "model.h5", root=root,
+                            root_label="apnet_repo")
+        assert r.exists is False and r.path == "models/model.h5"

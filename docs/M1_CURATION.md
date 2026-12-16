@@ -1,7 +1,12 @@
 # M1 step 2: the curated evaluation table, and where every input came from
 
-`python scripts/run_m1_curate.py --config configs/m1_curate.yaml` — 1.6 s, no network, no
-TensorFlow, no Psi4.
+```
+PLE_RAW=<where the AP-Net download landed> python scripts/run_m1_curate.py --config configs/m1_curate.yaml
+```
+
+2.5 s, no network, no TensorFlow, no Psi4. The config addresses the download through
+`${PLE_RAW}` rather than a literal path, and the run stops if it is unset: an empty expansion
+would read from somewhere real and confusing like `/src/...`.
 
 AP-Net states no licence upstream, so its source, its 32 pretrained weight files and its dimer
 pickles are never committed here. Everything downstream therefore reads two things: a curated
@@ -16,10 +21,14 @@ redistribute. `curated_s66x8_structure.csv` carries the same 528 rows without th
 columns and is committed, so the grouping can be audited without the labels. Regenerating
 the labelled table takes under three seconds.
 
-One thing left open for Fahim: `results/m1/overlap_per_dimer.csv`, committed in M1 step 1,
-carries a `Total` column for all 528 rows. That predates this split and is the same kind of
-redistribution. It is flagged rather than quietly rewritten, since removing it would change
-a published result file.
+Two things left open for Fahim, both predating this step and both flagged rather than quietly
+rewritten, since changing either edits a published result file:
+
+- `results/m1/overlap_per_dimer.csv` carries a `Total` column for all 528 rows — the same
+  redistribution the split above avoids.
+- `configs/m1_overlap.yaml` still addresses the download by a literal absolute path, which
+  commits one machine's folder layout and its user name. `configs/m1_curate.yaml` uses
+  `${PLE_RAW}` instead; the older config could follow.
 
 528 rows: 66 dimers × 8 separations, no row missing a label.
 
@@ -44,6 +53,13 @@ Three decisions are made here and nowhere else:
   project could publish a wrong number.
 
 ## Provenance — `results/m1/provenance.json`
+
+Every path is stored **relative to a named root** (`apnet_repo`, `download_dir`, `this_repo`),
+never absolutely. An absolute path would publish whoever ran it and their directory layout, and
+would be useless to a reader reproducing elsewhere: what identifies an input is its root, its
+path inside that root, and its digest. A file that turns out not to sit under the root it was
+declared against is recorded as `<outside apnet_repo>/name` rather than falling back to an
+absolute path.
 
 36 files, 63.2 MB fingerprinted: the AP-Net tarball, the S66x8 pickle, this repository's own two
 M1 outputs, and all 32 pretrained `models/*/model.h5` weight files.

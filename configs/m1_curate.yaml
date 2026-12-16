@@ -3,8 +3,11 @@
 # Curation needs only the S66x8 pickle and the novelty classes M1 step 1 already wrote, so the
 # training pickles are not read again here: the two steps cannot disagree about novelty because
 # only one of them computes it.
-apnet_repo: C:/Users/Fahim/AppData/Local/GITHERO/data/protein-ligand-energetics/raw/src/zachglick-AP-Net-e477fff
-apnet_tarball: C:/Users/Fahim/AppData/Local/GITHERO/data/protein-ligand-energetics/raw/apnet.tar.gz
+# Where the run-time download landed. Expressed against an environment variable so no machine's
+# folder layout - or its user name - is committed. Set it before running, e.g.
+#   PLE_RAW=/path/to/protein-ligand-energetics/raw python scripts/run_m1_curate.py
+apnet_repo: ${PLE_RAW}/src/zachglick-AP-Net-e477fff
+apnet_tarball: ${PLE_RAW}/apnet.tar.gz
 benchmark: s66x8
 novelty_from: results/m1/overlap_per_dimer.csv
 overlap_summary: results/m1/overlap_summary.json

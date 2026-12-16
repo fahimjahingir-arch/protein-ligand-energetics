@@ -38,19 +38,37 @@ def sha256_matches(path: str | Path, expected: str) -> bool:
 
 @dataclass(frozen=True)
 class FileRecord:
-    """One input file: where it was read from, how big it is, and what it hashed to."""
+    """One input file: which tree it came from, where inside it, its size and its digest.
+
+    The path is stored relative to a named root rather than absolutely. An absolute path here
+    would publish whoever ran it and their directory layout, and would be useless to a reader
+    reproducing on another machine: what identifies the input is the root it belongs to, the
+    path inside that root, and the digest. Where no root applies, the path is kept as given.
+    """
     role: str
     path: str
     bytes: int
     sha256: str
     exists: bool = True
+    root: str = ""
 
     @classmethod
-    def of(cls, role: str, path: str | Path) -> "FileRecord":
+    def of(cls, role: str, path: str | Path, *, root: str | Path = "",
+           root_label: str = "") -> "FileRecord":
         p = Path(path)
+        shown = str(p)
+        if root:
+            try:
+                shown = Path(p).resolve().relative_to(Path(root).resolve()).as_posix()
+            except ValueError:
+                # Not under the root it was declared against: say so rather than silently
+                # falling back to an absolute path that leaks the layout.
+                shown = f"<outside {root_label or 'root'}>/{p.name}"
         if not p.is_file():
-            return cls(role=role, path=str(p), bytes=0, sha256="", exists=False)
-        return cls(role=role, path=str(p), bytes=p.stat().st_size, sha256=sha256(p))
+            return cls(role=role, path=shown, bytes=0, sha256="", exists=False,
+                       root=root_label)
+        return cls(role=role, path=shown, bytes=p.stat().st_size, sha256=sha256(p),
+                   root=root_label)
 
 
 def interpreter() -> dict:
