@@ -1,0 +1,33 @@
+{
+  "n_rows": 528,
+  "n_dimers": 66,
+  "separations_per_dimer": [
+    8
+  ],
+  "dimers_per_category": {
+    "hbond": 23,
+    "dispersion": 23,
+    "mixed": 20
+  },
+  "dimers_per_novelty": {
+    "both_monomers_seen": 25,
+    "unseen": 17,
+    "one_monomer_seen": 14,
+    "pair_seen": 10
+  },
+  "max_abs_closure_error_kcal": 7.105427357601002e-15,
+  "closure_within_tolerance": true,
+  "n_missing_labels": 0,
+  "dimers_with_name_order_reversed": [
+    "NeopentanePentane"
+  ],
+  "total_kcal_range": [
+    -21.473106223819777,
+    0.5194675669125611
+  ],
+  "seconds": 2.5,
+  "inputs": {
+    "pickle": "C:\\Users\\Fahim\\AppData\\Local\\GITHERO\\data\\protein-ligand-energetics\\raw\\src\\zachglick-AP-Net-e477fff\\datasets\\s66x8\\dimers.pkl",
+    "novelty": "results\\m1\\overlap_per_dimer.csv"
+  }
+}

@@ -228,3 +228,8 @@ results/**/*.pdb
 
 # Psi4 writes a timing file into the working directory
 timer.dat
+
+# The labelled evaluation table is derived from AP-Net's dimer pickle, which states no licence
+# upstream. Regenerate it with scripts/run_m1_curate.py; the committed
+# curated_s66x8_structure.csv carries the same rows without the label columns.
+results/m1/curated_s66x8.csv

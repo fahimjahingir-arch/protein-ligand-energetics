@@ -1,0 +1,30 @@
+# M1 step 2: the curated evaluation table and its provenance manifest.
+#
+# Curation needs only the S66x8 pickle and the novelty classes M1 step 1 already wrote, so the
+# training pickles are not read again here: the two steps cannot disagree about novelty because
+# only one of them computes it.
+apnet_repo: C:/Users/Fahim/AppData/Local/GITHERO/data/protein-ligand-energetics/raw/src/zachglick-AP-Net-e477fff
+apnet_tarball: C:/Users/Fahim/AppData/Local/GITHERO/data/protein-ligand-energetics/raw/apnet.tar.gz
+benchmark: s66x8
+novelty_from: results/m1/overlap_per_dimer.csv
+overlap_summary: results/m1/overlap_summary.json
+
+# Pinned upstream state. The tarball checksum was recorded when M0 first downloaded it; a
+# mismatch here means the upstream tarball changed under a moving ref and every number in this
+# repository would need re-deriving.
+pinned_commit: e477fff
+expected_sha256:
+  apnet_tarball: b0dc0e28fd3a4a82f9e0776e360cf27c2dea9e4fc1ed545bb268233a8fb9d2c6
+
+# Pretrained weights to fingerprint. One per model directory, not one per file in
+# models/ - a glob of models/*.h5 matches nothing and the manifest looks complete. Not pinned to an expected digest: no upstream checksum is
+# published for them, so the manifest records what was read and claims nothing more.
+weights_glob: "models/*/model.h5"
+
+notes: >-
+  AP-Net states no licence upstream, so neither its source, its weights nor its dimer pickles
+  are committed here. This manifest is what lets a reader establish they fetched the same bytes.
+
+# How many weight files there should be. M0 loaded 32 pretrained models; if the glob stops
+# matching them, fail rather than write a manifest that fingerprints nothing.
+expected_weight_files: 32
