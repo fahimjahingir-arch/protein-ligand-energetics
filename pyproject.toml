@@ -13,10 +13,12 @@ authors = [{ name = "fahimjahingir-arch" }]
 requires-python = ">=3.10"
 # The gate itself needs almost nothing: it shells out to the Psi4 and TensorFlow
 # environments rather than importing them, which is what lets the tests run in CI.
-dependencies = ["pyyaml"]
+dependencies = ["pyyaml", "numpy"]
 
 [project.optional-dependencies]
 dev = ["pytest"]
+# The M1 scripts read the AP-Net pickles and draw figures; the tested package code does not need these.
+analysis = ["pandas>=2.2", "matplotlib"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
