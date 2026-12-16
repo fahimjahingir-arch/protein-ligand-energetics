@@ -78,13 +78,13 @@
     },
     "dispersion": {
       "pair_seen": 0,
-      "both_monomers_seen": 6,
+      "both_monomers_seen": 5,
       "one_monomer_seen": 7,
       "unseen": 11
     },
     "mixed": {
       "pair_seen": 2,
-      "both_monomers_seen": 8,
+      "both_monomers_seen": 9,
       "one_monomer_seen": 6,
       "unseen": 3
     }
@@ -186,5 +186,5 @@
     "numpy": "2.5.5",
     "pandas": "3.1.2"
   },
-  "seconds": 18.1
+  "seconds": 9.1
 }

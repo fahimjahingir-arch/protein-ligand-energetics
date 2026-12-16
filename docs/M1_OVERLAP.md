@@ -62,8 +62,14 @@ AP-Net paper's own use of it as an external test.
 | S66 category | pair seen | both seen | one seen | unseen |
 |---|---|---|---|---|
 | hydrogen-bonded (1-23) | 8 | 11 | 1 | 3 |
-| dispersion (24-47) | 0 | 6 | 7 | 11 |
-| mixed (48-66) | 2 | 8 | 6 | 3 |
+| dispersion (24-46) | 0 | 5 | 7 | 11 |
+| mixed (47-66) | 2 | 9 | 6 | 3 |
+
+*Corrected 2026-12-16.* The first version of this table put the dispersion boundary at 47 and
+read 24 / 19 for dispersion and mixed. S66's own split is 23 / 23 / 20 at ids 1-23, 24-46 and
+47-66 (Rezac et al. 2011): dimer 47 is BenzeneBenzeneTS, which belongs with the other T-shaped
+dimers at 48 and 49. Only that one dimer moves, from `both_monomers_seen` dispersion to
+`both_monomers_seen` mixed; nothing else in this document changes.
 
 The training data are built around N-methylacetamide ("Peptide" in S66), which appears in every
 non-side-chain training dimer (7,405 of 9,478). The remaining 2,073 are amino-acid side-chain

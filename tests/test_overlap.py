@@ -158,7 +158,21 @@ def test_split_dimer_name_rejects_unknown():
 
 
 def test_s66_category_boundaries():
-    assert [ov.s66_category(i) for i in (1, 23, 24, 47, 48, 66)] == [
+    """Rezac et al. (2011) split S66 as 1-23 / 24-46 / 47-66, i.e. 23 / 23 / 20 dimers.
+
+    An earlier version of this test pinned the dispersion boundary at 47 and so locked in an
+    off-by-one. Dimer 47 is BenzeneBenzeneTS; 48 and 49 are PyridinePyridineTS and
+    BenzenePyridineTS. Putting 47 in a different group from the other two T-shaped dimers is
+    incoherent on its face, which is how the error surfaced.
+    """
+    assert [ov.s66_category(i) for i in (1, 23, 24, 46, 47, 66)] == [
         "hbond", "hbond", "dispersion", "dispersion", "mixed", "mixed"]
     with pytest.raises(ValueError):
         ov.s66_category(67)
+
+
+def test_s66_groups_have_the_published_sizes():
+    """23 hydrogen-bonded, 23 dispersion-dominated, 20 mixed - the counts are the check."""
+    from collections import Counter
+    counts = Counter(ov.s66_category(i) for i in range(1, 67))
+    assert counts == {"hbond": 23, "dispersion": 23, "mixed": 20}

@@ -214,8 +214,19 @@ def split_dimer_name(name: str) -> tuple[str, str]:
     return parts[0], parts[1]
 
 
+#: Where S66's three groups end. Rezac, Riley and Hobza (2011) divide the set into 23
+#: electrostatics-dominated (commonly called hydrogen-bonded), 23 dispersion-dominated and 20
+#: mixed dimers: ids 1-23, 24-46 and 47-66. The dispersion boundary is 46, not 47 - dimer 47 is
+#: BenzeneBenzeneTS, which belongs with the other T-shaped dimers at 48 and 49 in the mixed
+#: group. The authors note the labels are somewhat arbitrary and depend on the decomposition
+#: scheme, so they are reported here as a grouping, never as a physical claim.
+HBOND_MAX, DISPERSION_MAX = 23, 46
+
+
 def s66_category(dimer_ind: int) -> str:
-    """S66's own grouping (Rezac et al. 2011): 1-23 hydrogen bonds, 24-47 dispersion, 48-66 mixed."""
+    """S66's own grouping: 1-23 hydrogen bonds, 24-46 dispersion, 47-66 mixed."""
     if not 1 <= dimer_ind <= 66:
         raise ValueError(f"S66 dimer index out of range: {dimer_ind}")
-    return "hbond" if dimer_ind <= 23 else "dispersion" if dimer_ind <= 47 else "mixed"
+    if dimer_ind <= HBOND_MAX:
+        return "hbond"
+    return "dispersion" if dimer_ind <= DISPERSION_MAX else "mixed"
