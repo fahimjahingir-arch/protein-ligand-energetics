@@ -1,0 +1,71 @@
+{
+  "scored": {
+    "psi4_sapt0": {
+      "deltas": {
+        "elst": -0.0005788785497760074,
+        "exch": -0.014966386531309439,
+        "ind": 0.015545315488071143,
+        "disp": -0.001030132671849593
+      },
+      "max_abs_delta": 0.015545315488071143
+    },
+    "exch_ind_in_exch": {
+      "deltas": {
+        "elst": -0.0005788785497760074,
+        "exch": 2.679131703709565,
+        "ind": -2.6785527747528044,
+        "disp": -0.001030132671849593
+      },
+      "max_abs_delta": 2.679131703709565
+    },
+    "exch_disp_in_exch": {
+      "deltas": {
+        "elst": -0.0005788785497760074,
+        "exch": 0.5261957989959427,
+        "ind": 0.015545315488071143,
+        "disp": -0.5421923181991017
+      },
+      "max_abs_delta": 0.5421923181991017
+    },
+    "no_delta_hf": {
+      "deltas": {
+        "elst": -0.0005788785497760074,
+        "exch": -0.014966386531309439,
+        "ind": 1.4297689068435688,
+        "disp": -0.001030132671849593
+      },
+      "max_abs_delta": 1.4297689068435688
+    }
+  },
+  "ranking": [
+    "psi4_sapt0",
+    "exch_disp_in_exch",
+    "no_delta_hf",
+    "exch_ind_in_exch"
+  ],
+  "best": "psi4_sapt0",
+  "best_max_abs_delta": 0.015545315488071143,
+  "runner_up": "exch_disp_in_exch",
+  "runner_up_max_abs_delta": 0.5421923181991017,
+  "separation_ratio": 34.878180414875374,
+  "identified": true,
+  "hf_total_local": -3.0250625958905974,
+  "hf_total_published": -3.025062646297583,
+  "terms_kcal": {
+    "elst10": -11.255663361610397,
+    "exch10": 11.521174997210508,
+    "ind20": -4.570448730376087,
+    "exch_ind20": 2.6940980902408755,
+    "delta_hf": -1.414223591355498,
+    "disp20": -2.3184298346781858,
+    "exch_disp20": 0.5411621855272521
+  },
+  "smallest_regrouping_kcal": 0.5411621855272521,
+  "published_kcal": {
+    "elst": -11.255084483060621,
+    "exch": 11.536141383741818,
+    "ind": -3.30611954697878,
+    "disp": -1.776237516479084
+  },
+  "reading": "The published labels use Psi4's own SAPT0 convention: exchange-induction inside induction, exchange-dispersion inside dispersion, delta-HF inside induction. The residual disagreement is far smaller than any regrouping would cause, so it is a numerical partition difference and not a convention difference. Components may therefore be compared directly in M2, carrying that residual as a systematic floor."
+}

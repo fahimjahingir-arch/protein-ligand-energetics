@@ -59,6 +59,9 @@ def main() -> int:
     ap.add_argument("--threads", type=int, default=6)
     ap.add_argument("--memory", default="4 GB")
     ap.add_argument("--output", default="/dev/null")
+    ap.add_argument("--all-variables", action="store_true",
+                    help="also dump every SAPT scalar Psi4 set, so a component grouping "
+                         "convention can be tested rather than assumed")
     args = ap.parse_args()
 
     out: dict = {"geometry": args.geometry, "basis": args.basis, "threads": args.threads}
@@ -81,6 +84,11 @@ def main() -> int:
         out["seconds"] = round(time.time() - started, 2)
         v = psi4.core.variables()
         out["kcal_mol"] = {k: v[name] * HARTREE_KCAL for k, name in VARIABLES.items()}
+        if args.all_variables:
+            # Every SAPT scalar, so the four grouped components can be re-derived from the
+            # individual terms instead of being taken on trust. Psi4 reports these in hartree.
+            out["all_kcal_mol"] = {name: val * HARTREE_KCAL for name, val in sorted(v.items())
+                                   if "SAPT" in name and isinstance(val, float)}
         out["ok"] = True
     except Exception as exc:  # the failure is the finding; report it, do not raise
         out["ok"] = False
