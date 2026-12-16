@@ -1,0 +1,190 @@
+{
+  "question": "Which S66x8 dimers did AP-Net's training data already contain, chemically or geometrically?",
+  "training_splits": [
+    "nma-training",
+    "nma-validation"
+  ],
+  "training_split_sizes": {
+    "nma-training": 9478,
+    "nma-validation": 498
+  },
+  "other_split_sizes": {
+    "nma-testing": 3560
+  },
+  "benchmark_rows": 528,
+  "benchmark_dimers": 66,
+  "sanity": {
+    "monomers_not_single_molecule": {
+      "nma-training": 0,
+      "nma-validation": 0,
+      "nma-testing": 0,
+      "s66x8": 0
+    },
+    "s66_dimers_whose_identity_drifts_across_separations": 0,
+    "s66_monomer_keys": 14,
+    "s66_monomer_names_mapping_to_one_key": 12,
+    "name_votes_per_key_where_not_unanimous": {
+      "C5H12:17c049b9c8a2be73": {
+        "Pentane": 64,
+        "Neopentane": 8
+      },
+      "C5H12:b66dc9465ec13def": {
+        "Pentane": 8,
+        "Neopentane": 40
+      }
+    },
+    "dimers_whose_name_order_is_reverse_of_geometry_order": [
+      "NeopentanePentane"
+    ],
+    "distinct_training_monomers": 109,
+    "distinct_training_pairs": 217
+  },
+  "s66_monomers_seen_in_training": [
+    "AcNH2",
+    "Benzene",
+    "Ethene",
+    "MeNH2",
+    "MeOH",
+    "Peptide",
+    "Pyridine",
+    "Water"
+  ],
+  "s66_monomers_unseen_in_training": [
+    "AcOH",
+    "Cyclopentane",
+    "Ethyne",
+    "Neopentane",
+    "Pentane",
+    "Uracil"
+  ],
+  "dimers_per_novelty_class": {
+    "pair_seen": 10,
+    "both_monomers_seen": 25,
+    "one_monomer_seen": 14,
+    "unseen": 17
+  },
+  "rows_per_novelty_class": {
+    "pair_seen": 80,
+    "both_monomers_seen": 200,
+    "one_monomer_seen": 112,
+    "unseen": 136
+  },
+  "dimers_per_category_and_novelty": {
+    "hbond": {
+      "pair_seen": 8,
+      "both_monomers_seen": 11,
+      "one_monomer_seen": 1,
+      "unseen": 3
+    },
+    "dispersion": {
+      "pair_seen": 0,
+      "both_monomers_seen": 6,
+      "one_monomer_seen": 7,
+      "unseen": 11
+    },
+    "mixed": {
+      "pair_seen": 2,
+      "both_monomers_seen": 8,
+      "one_monomer_seen": 6,
+      "unseen": 3
+    }
+  },
+  "pair_seen_dimers": [
+    "AcNH2AcNH2",
+    "BenzenePeptideNHpi",
+    "MeNH2Peptide",
+    "MeOHMeOH",
+    "MeOHPeptide",
+    "PeptideEthene",
+    "PeptideMeNH2",
+    "PeptideMeOH",
+    "PeptideWater",
+    "WaterPeptide"
+  ],
+  "both_monomers_seen_dimers": [
+    "BenzeneAcNH2NHpi",
+    "BenzeneBenzeneTS",
+    "BenzeneBenzenepipi",
+    "BenzeneEthene",
+    "BenzeneMeNH2NHpi",
+    "BenzeneMeOHOHpi",
+    "BenzenePyridineTS",
+    "BenzenePyridinepipi",
+    "BenzeneWaterOHpi",
+    "MeNH2MeNH2",
+    "MeNH2MeOH",
+    "MeNH2Pyridine",
+    "MeNH2Water",
+    "MeOHMeNH2",
+    "MeOHPyridine",
+    "MeOHWater",
+    "PeptidePeptide",
+    "PyridineEthene",
+    "PyridinePyridineCHN",
+    "PyridinePyridineTS",
+    "PyridinePyridinepipi",
+    "WaterMeNH2",
+    "WaterMeOH",
+    "WaterPyridine",
+    "WaterWater"
+  ],
+  "pairs_also_in_test_split": {
+    "nma-testing": []
+  },
+  "near_duplicate_rule": "a training dimer of the same monomer pair whose contact-fingerprint distance is below 0.5 x the distance between this S66x8 point and its nearest neighbouring separation of the same dimer",
+  "near_duplicate_rows": 0,
+  "near_duplicate_dimers": [],
+  "threshold_sensitivity": {
+    "0.25": {
+      "rows": 0,
+      "dimers": []
+    },
+    "0.5": {
+      "rows": 0,
+      "dimers": []
+    },
+    "1": {
+      "rows": 13,
+      "dimers": [
+        "MeNH2Peptide",
+        "MeOHMeOH",
+        "MeOHPeptide",
+        "PeptideEthene",
+        "PeptideMeNH2",
+        "PeptideMeOH",
+        "WaterPeptide"
+      ]
+    },
+    "2": {
+      "rows": 44,
+      "dimers": [
+        "AcNH2AcNH2",
+        "BenzenePeptideNHpi",
+        "MeNH2Peptide",
+        "MeOHMeOH",
+        "MeOHPeptide",
+        "PeptideEthene",
+        "PeptideMeNH2",
+        "PeptideMeOH",
+        "PeptideWater",
+        "WaterPeptide"
+      ]
+    }
+  },
+  "pair_seen_nn_ratio": {
+    "min": 0.5588115087984767,
+    "median": 1.7833983775257625,
+    "max": 9.10011311029126
+  },
+  "pair_seen_nn_label_gap_kcal": {
+    "median_abs": 1.9474514602529593,
+    "max_abs": 8.19657739046369
+  },
+  "caveat": "The splits checked are the ones shipped with the pretrained weights at commit e477fff, which the shipped training script reads. That the published 'paper' models were fitted on exactly these files is the natural reading of the repository, not something verified independently.",
+  "environment": {
+    "python": "3.13.7",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  },
+  "seconds": 18.1
+}

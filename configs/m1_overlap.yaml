@@ -1,0 +1,22 @@
+# M1 overlap check. The AP-Net source (and its dimer pickles) is downloaded at run time and
+# never committed: the upstream repository states no licence.
+apnet_repo: C:/Users/Fahim/AppData/Local/GITHERO/data/protein-ligand-energetics/raw/src/zachglick-AP-Net-e477fff
+
+# What the weights were fitted on. train_sapt_component.py fits on nma-training and selects on
+# nma-validation, so both count as "seen". nma-testing was held out by the authors; overlap with
+# it is reported but does not make an S66x8 dimer in-sample.
+training_splits: [nma-training, nma-validation]
+other_splits: [nma-testing]
+benchmark: s66x8
+
+# A training dimer closer than this fraction of S66x8's own step between neighbouring
+# separations counts as a geometric near-duplicate.
+near_duplicate_fraction: 0.5
+
+caveat: >-
+  The splits checked are the ones shipped with the pretrained weights at commit e477fff, which
+  the shipped training script reads. That the published 'paper' models were fitted on exactly
+  these files is the natural reading of the repository, not something verified independently.
+
+# Re-count near-duplicates at these fractions too, so the conclusion is not an artefact of 0.5.
+sensitivity_fractions: [0.25, 0.5, 1.0, 2.0]

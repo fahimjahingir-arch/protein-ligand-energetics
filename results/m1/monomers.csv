@@ -1,0 +1,15 @@
+monomer,formula,graph_key,n_nma-training,n_nma-validation,n_nma-testing
+AcNH2,C2H5NO,6c657c5211ad7841,317,22,0
+AcOH,C2H4O2,4e3639730d66b2d5,0,0,0
+Benzene,C6H6,4832368cb111e4ac,45,4,0
+Cyclopentane,C5H10,52785bab848fa52c,0,0,0
+Ethene,C2H4,6ac0a9c1e036d8eb,60,0,0
+Ethyne,C2H2,af64d0701a291d69,0,0,0
+MeNH2,CH5N,45847cf92a50802d,102,7,0
+MeOH,CH4O,da6a0d8e8eee8c72,161,14,0
+Neopentane,C5H12,b66dc9465ec13def,0,0,0
+Pentane,C5H12,17c049b9c8a2be73,0,0,0
+Peptide,C3H7NO,fa96aa4f18b6dc8e,7405,379,3560
+Pyridine,C5H5N,0d5ba59164cabf4a,82,5,0
+Uracil,C4H4N2O2,de73d057b35d44a9,0,0,169
+Water,H2O,13252c89885273a4,55,3,0

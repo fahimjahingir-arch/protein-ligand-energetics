@@ -6,7 +6,17 @@
 energies match SAPT0/jun-cc-pVDZ references across dimer types and separations - in total, and
 component by component?
 
-**Status: M0 (feasibility gate) complete. No benchmark result yet, and none is claimed.**
+**Status: M0 (feasibility gate) complete; M1 overlap check complete. No benchmark result yet,
+and none is claimed.**
+
+**M1 overlap check: S66x8 is out-of-sample.** AP-Net's shipped training and validation data
+hold 9,976 dimers. 10 of the 66 S66 dimers have their monomer pair in that data, but **none of
+the 528 S66x8 points has a geometric near-duplicate there**: the nearest is 0.56 of S66x8's own
+separation step away. The catch is that novelty is confounded with interaction type: 8 of the
+10 pair-seen dimers are hydrogen-bonded, and 11 of the 17 fully unseen dimers are
+dispersion-bound. So M2 must compare novelty classes *within* S66 categories. Details: [`docs/M1_OVERLAP.md`](docs/M1_OVERLAP.md).
+
+![nearest training neighbour per S66x8 point](results/m1/overlap_nn.png)
 
 M0 exists because the rest of the project is only worth planning if two things run on this
 machine: a quantum-chemistry code that can produce SAPT0 references, and a 2020-vintage neural
@@ -85,7 +95,8 @@ verdict here depends on dependency versions that move:
 
 The pinned upstream commit and the archive's SHA-256 are recorded in `results/m0/gate.json`.
 Nothing in this repository requires Psi4 or TensorFlow to be installed: `pip install -e ".[dev]"`
-and `pytest` need only `pyyaml` and `pytest`, which is what lets the test suite run in CI.
+and `pytest` need only `pyyaml`, `numpy` and `pytest`, which is what lets the test suite run in CI.
+The M1 script additionally needs `pandas` and `matplotlib` (`pip install -e ".[analysis]"`).
 
 ## Reproduce
 
@@ -96,6 +107,8 @@ py -3 -m venv .venv; .\.venv\Scripts\Activate.ps1
 pip install -e ".[dev]"
 pytest -q
 python scripts\run_m0.py --config configs\m0_gate.yaml
+pip install -e ".[analysis]"
+python scripts\run_m1_overlap.py --config configs\m1_overlap.yaml
 ```
 
 **macOS / Linux**
@@ -105,6 +118,8 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 pytest -q
 python scripts/run_m0.py --config configs/m0_gate.yaml   # set use_wsl: false in the config
+pip install -e ".[analysis]"
+python scripts/run_m1_overlap.py --config configs/m1_overlap.yaml   # set apnet_repo to your download
 ```
 
 Set the two interpreter paths in `configs/m0_gate.yaml` to your own Psi4 and TensorFlow
@@ -122,15 +137,18 @@ src/plenergetics/
   probes.py       running probes (thin) and interpreting them into verdicts (pure, tested)
   probe_scripts/  the scripts that run inside the Psi4 and TensorFlow environments
   pipeline.py     the M0 run, with a cache so a report rebuild costs nothing
+  overlap.py      bond-graph monomer identity, contact fingerprints, novelty classes
 scripts/run_m0.py   M0 entry point
+scripts/run_m1_overlap.py  M1 train/test overlap check
 configs/m0_gate.yaml  interpreter paths, which dimers to cross-check, thresholds
-tests/              48 tests; no network, no Psi4, no TensorFlow
+tests/              74 tests; no network, no Psi4, no TensorFlow
 results/m0/         gate.json, crosscheck.json, and every raw probe payload
+results/m1/         overlap summary, per-dimer table, monomer counts, figure
 ```
 
 ## Tests
 
-48 tests, and they run without Psi4, TensorFlow, WSL or a network. What they pin is the
+74 tests, and they run without Psi4, TensorFlow, WSL or a network. What they pin is the
 reasoning: that a SAPT0 decomposition whose components do not sum to its total is reported as
 degraded rather than passed; that a *flipped* sign convention is caught even though it preserves
 closure; that the published labels' column names may be capitalised or not; that a Keras 3 load
@@ -161,12 +179,9 @@ weights are not covered by it.
 
 ## What is still open
 
-- **M1:** the dataset proper - provenance manifest with checksums, the train/test overlap
-  question (AP-Net's published models were trained on dimers that may overlap S66x8), unit and
-  geometry preparation, and tests.
-- **The overlap question is the project's main threat** and is deliberately M1's first task: if
-  the pretrained weights saw these dimers in training, "how well does AP-Net match SAPT0" is
-  measuring memorisation, and the comparison has to move to held-out dimer types.
+- **M1 (rest):** provenance manifest with checksums, unit and geometry preparation, and
+  tests. The overlap question that was M1's first task is answered above: no geometric
+  near-duplicates, so the benchmark question stands, with the category confound to control.
 - **M2:** AP-Net inference over the dataset through its own featuriser, with baselines.
 - **M3:** a Psi4 SAPT0 reproduction subset, sized by the budget the gate measured, with full
   inputs and outputs committed.
