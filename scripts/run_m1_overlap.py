@@ -25,6 +25,7 @@ import pandas as pd
 import yaml
 
 from plenergetics import overlap as ov
+from plenergetics import provenance as prov
 
 def keyed(df: pd.DataFrame) -> pd.DataFrame:
     df = df.copy()
@@ -45,7 +46,7 @@ def main() -> None:
     args = ap.parse_args()
     cfg = yaml.safe_load(args.config.read_text(encoding="utf-8"))
     t0 = time.time()
-    root = Path(cfg["apnet_repo"]) / "datasets"
+    root = Path(prov.expand_env(cfg["apnet_repo"])) / "datasets"
     args.out_dir.mkdir(parents=True, exist_ok=True)
 
     splits = {name: keyed(pd.read_pickle(root / name / "dimers.pkl")) for name in cfg["training_splits"] + cfg["other_splits"]}

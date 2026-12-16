@@ -19,8 +19,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import os
-import re
 import time
 from pathlib import Path
 
@@ -43,20 +41,6 @@ def novelty_from_overlap(path: Path) -> dict[str, str]:
         bad = sorted(per_dimer[per_dimer != 1].index)
         raise ValueError(f"novelty differs between separations of the same dimer: {bad}")
     return df.drop_duplicates("dimer_name").set_index("dimer_name")["novelty"].to_dict()
-
-
-def expand(value: str) -> str:
-    """Substitute ${NAME} from the environment, failing loudly on an unset one.
-
-    Config paths are written against an environment variable so that no machine's folder layout,
-    or its user name, is committed. An unset variable must stop the run: silently expanding it to
-    an empty string would send the read somewhere real and confusing, like /src/....
-    """
-    missing = [m for m in re.findall(r"\$\{(\w+)\}", str(value)) if m not in os.environ]
-    if missing:
-        raise SystemExit(f"config path {value!r} needs {missing} in the environment; "
-                         f"set it to where the AP-Net download landed")
-    return re.sub(r"\$\{(\w+)\}", lambda m: os.environ[m.group(1)], str(value))
 
 
 def reversed_order_from_summary(path: Path) -> list[str]:
@@ -82,14 +66,14 @@ def main() -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
     t0 = time.time()
 
-    repo = Path(expand(cfg["apnet_repo"]))
+    repo = Path(prov.expand_env(cfg["apnet_repo"]))
     pickle_path = repo / "datasets" / cfg["benchmark"] / "dimers.pkl"
     novelty_path = Path(cfg["novelty_from"])
 
     # --- provenance first, so a checksum mismatch is recorded even if curation then fails
     # Paths are recorded relative to a named root, never absolutely: an absolute path would
     # publish whoever ran this and their folder layout, and means nothing on another machine.
-    tarball = Path(expand(cfg["apnet_tarball"]))
+    tarball = Path(prov.expand_env(cfg["apnet_tarball"]))
     here = Path.cwd()
     files = [prov.FileRecord.of("apnet_tarball", tarball, root=tarball.parent,
                                 root_label="download_dir"),

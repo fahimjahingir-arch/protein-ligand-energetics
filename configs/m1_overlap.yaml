@@ -1,6 +1,8 @@
 # M1 overlap check. The AP-Net source (and its dimer pickles) is downloaded at run time and
 # never committed: the upstream repository states no licence.
-apnet_repo: C:/Users/Fahim/AppData/Local/GITHERO/data/protein-ligand-energetics/raw/src/zachglick-AP-Net-e477fff
+# Addressed through an environment variable so no machine's folder layout - or its user name -
+# is committed. Set PLE_RAW to where the run-time download landed.
+apnet_repo: ${PLE_RAW}/src/zachglick-AP-Net-e477fff
 
 # What the weights were fitted on. train_sapt_component.py fits on nma-training and selects on
 # nma-validation, so both count as "seen". nma-testing was held out by the authors; overlap with

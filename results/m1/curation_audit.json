@@ -25,7 +25,7 @@
     -21.473106223819777,
     0.5194675669125611
   ],
-  "seconds": 1.5,
+  "seconds": 1.0,
   "inputs": {
     "pickle": "dimers.pkl",
     "novelty": "results/m1/overlap_per_dimer.csv"

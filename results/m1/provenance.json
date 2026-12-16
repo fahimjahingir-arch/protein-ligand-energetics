@@ -28,8 +28,8 @@
     {
       "role": "overlap_summary",
       "path": "results/m1/overlap_summary.json",
-      "bytes": 4677,
-      "sha256": "cb8047dd80d8de9e5c0594e4c8c1de0b23460c1a7fb1ae1bdcf6af8a3c0dfbb7",
+      "bytes": 4678,
+      "sha256": "ca814203d00fc12715057fa79a3f586333ea304aac18e7ea8231f648174279bb",
       "exists": true,
       "root": "this_repo"
     },
@@ -309,7 +309,7 @@
     "overlap_summary": {
       "status": "unverified",
       "expected": "",
-      "got": "cb8047dd80d8de9e5c0594e4c8c1de0b23460c1a7fb1ae1bdcf6af8a3c0dfbb7"
+      "got": "ca814203d00fc12715057fa79a3f586333ea304aac18e7ea8231f648174279bb"
     },
     "weights/Disp_paper1": {
       "status": "unverified",

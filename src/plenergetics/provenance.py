@@ -13,7 +13,9 @@ records what was checked and leaves the claim unmade.
 from __future__ import annotations
 
 import hashlib
+import os
 import platform
+import re
 import sys
 from dataclasses import asdict, dataclass
 from pathlib import Path
@@ -112,3 +114,17 @@ def manifest(files: list[FileRecord], *, pinned_commit: str = "",
         "environment": interpreter(),
         "notes": notes,
     }
+
+
+def expand_env(value: str) -> str:
+    """Substitute ``${NAME}`` from the environment, raising on an unset one.
+
+    Config paths are written against an environment variable so no machine's folder layout, or
+    its user name, is committed. An unset variable has to stop the run: expanding it to an empty
+    string would send the read somewhere real and confusing, like ``/src/...``.
+    """
+    missing = [m for m in re.findall(r"\$\{(\w+)\}", str(value)) if m not in os.environ]
+    if missing:
+        raise KeyError(f"config path {value!r} needs {missing} in the environment; "
+                       "set it to where the run-time download landed")
+    return re.sub(r"\$\{(\w+)\}", lambda m: os.environ[m.group(1)], str(value))

@@ -21,14 +21,12 @@ redistribute. `curated_s66x8_structure.csv` carries the same 528 rows without th
 columns and is committed, so the grouping can be audited without the labels. Regenerating
 the labelled table takes under three seconds.
 
-Two things left open for Fahim, both predating this step and both flagged rather than quietly
-rewritten, since changing either edits a published result file:
-
-- `results/m1/overlap_per_dimer.csv` carries a `Total` column for all 528 rows — the same
-  redistribution the split above avoids.
-- `configs/m1_overlap.yaml` still addresses the download by a literal absolute path, which
-  commits one machine's folder layout and its user name. `configs/m1_curate.yaml` uses
-  `${PLE_RAW}` instead; the older config could follow.
+Where the line is drawn: an **analysis output** that quotes reference energies stays — that is
+what a results file is, and `results/m1/overlap_per_dimer.csv` needs its `Total` column to show
+the nearest-neighbour label gap. What does not get committed is a **re-export**: the labelled
+curated table is all five label columns for all 528 rows, which is the dataset itself rather
+than a finding about it. Both readings of the no-redistribution rule were live; this is the one
+taken, and it is recorded here rather than left implicit.
 
 528 rows: 66 dimers × 8 separations, no row missing a label.
 
