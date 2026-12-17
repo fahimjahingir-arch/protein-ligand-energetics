@@ -81,7 +81,7 @@ def main() -> None:
 
     comp = C.component_claims(frame)
     print("per component, against M1's systematic floor of "
-          f"{C.COMPONENT_FLOOR_KCAL} kcal/mol:")
+          "per-component, kcal/mol: " + str(C.COMPONENT_FLOOR_KCAL))
     print(comp.to_string(index=False, float_format=lambda v: f"{v:.3f}"))
 
     # Ensemble spread: the eight members' disagreement, which is the model's own uncertainty.

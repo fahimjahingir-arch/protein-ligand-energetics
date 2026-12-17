@@ -8,9 +8,11 @@ claimed, and both are enforced here rather than left to the reader:
   hydrogen-bonded ones, 8 are pair-seen and 3 unseen. So an error that grows from `pair_seen` to
   `unseen` is also a move from hydrogen bonds to dispersion. Error is therefore reported by
   novelty *within* S66 category, and a cell too small to support a claim says so.
-* **Component comparisons carry a systematic floor.** The published labels and a local Psi4 run
-  partition the same Hartree-Fock interaction energy slightly differently - up to 0.064 kcal/mol
-  on the largest dimer measured. A component difference below that floor is not a finding.
+* **Component comparisons carry a systematic floor, and it differs per component.** The published
+  labels and a local Psi4 run disagree in two independent ways: a pure exchange-induction
+  partition, which leaves electrostatics + exchange + induction identical to 1e-6, and a
+  single-signed dispersion offset. So exchange and induction have a floor around 0.03 while
+  dispersion's is ten times smaller. One number cannot stand for all four.
 """
 from __future__ import annotations
 
@@ -19,9 +21,20 @@ import pandas as pd
 
 from .sapt import COMPONENTS
 
-#: Per-component systematic floor, in kcal/mol: the largest label-versus-Psi4 partition
-#: difference M0 measured (PentanePentane, 34 atoms). Component claims below this are noise.
-COMPONENT_FLOOR_KCAL = 0.064
+#: Per-component systematic floor, in kcal/mol: the largest label-versus-Psi4 residual M3
+#: measured over 28 recomputed rows, per component.
+#:
+#: An earlier version of this module used a single floor of 0.064 for every component. That
+#: number is the *exchange* residual on one dimer (PentanePentane in M0), and applying it to
+#: dispersion overstated dispersion's floor by 5x against the same dimer and 19x against M3's
+#: median. It led M2 to report AP-Net's dispersion error as indistinguishable from label
+#: ambiguity when it is in fact about 30x the dispersion residual. The two disagreements have
+#: different causes and different sizes, so they get different floors.
+COMPONENT_FLOOR_KCAL = {"elst": 0.017, "exch": 0.034, "ind": 0.037, "disp": 0.017}
+
+#: What to use when a single number is unavoidable, e.g. for the total. The total's residual is
+#: dispersion's, because the exchange-induction partition cancels inside it.
+TOTAL_FLOOR_KCAL = 0.017
 
 #: A group with fewer *dimers* than this cannot support a claim about its mean error. The count
 #: that matters is dimers, not rows: the eight separations of one dimer are the same chemistry
@@ -93,17 +106,25 @@ def by_novelty_within_category(frame: pd.DataFrame, component: str = "total") ->
 
 
 def component_claims(frame: pd.DataFrame,
-                     floor: float = COMPONENT_FLOOR_KCAL) -> pd.DataFrame:
-    """Per-component error, and whether it clears the systematic floor from M1.
+                     floors: dict[str, float] | None = None) -> pd.DataFrame:
+    """Per-component error against that component's own measured floor.
 
-    A component whose MAE sits below the floor is reported as indistinguishable from the
-    label-partition difference rather than as an accurate prediction: the two cannot be told
-    apart with these labels.
+    A component whose MAE sits below its floor cannot be told apart from the label disagreement
+    and is not reported as an accurate prediction. Each component is compared against its own
+    residual, because exchange and induction disagree by about 0.03 kcal/mol while dispersion
+    disagrees by a tenth of that - comparing dispersion against the exchange figure is the
+    mistake this signature exists to prevent.
     """
+    floors = floors or COMPONENT_FLOOR_KCAL
+    missing = [c for c in COMPONENTS if c not in floors]
+    if missing:
+        raise KeyError(f"no measured floor for {missing}; a shared fallback is what produced "
+                       "the withdrawn M2 dispersion claim, so it is not offered")
     rows = []
     for c in COMPONENTS:
         e = frame[f"err_{c}"].to_numpy(float)
         mae = float(np.mean(np.abs(e)))
+        floor = floors[c]
         rows.append({"component": c, "n": len(e), "mae": mae, "bias": float(np.mean(e)),
                      "rmse": float(np.sqrt(np.mean(np.square(e)))),
                      "floor_kcal": floor,
