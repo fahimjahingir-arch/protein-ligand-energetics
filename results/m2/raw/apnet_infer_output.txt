@@ -1,0 +1,47 @@
+WARNING:tensorflow:From /home/fahimresearch/githero/b3/envs/apnet/lib/python3.11/site-packages/tensorflow/python/util/deprecation.py:588: calling function (from tensorflow.python.eager.polymorphic_function.polymorphic_function) with experimental_relax_shapes is deprecated and will be removed in a future version.
+Instructions for updating:
+experimental_relax_shapes is deprecated, use reduce_retracing instead
+
+Evaluating Elst with AP-Net
+ Ensemble member 1 MAE :    1.133
+ Ensemble member 2 MAE :    1.031
+ Ensemble member 3 MAE :    1.059
+ Ensemble member 4 MAE :    0.928
+ Ensemble member 5 MAE :    1.043
+ Ensemble member 6 MAE :    1.077
+ Ensemble member 7 MAE :    1.059
+ Ensemble member 8 MAE :    0.984
+ Ensemble total    MAE :    0.997
+
+Evaluating Exch with AP-Net
+ Ensemble member 1 MAE :    0.360
+ Ensemble member 2 MAE :    0.384
+ Ensemble member 3 MAE :    0.336
+ Ensemble member 4 MAE :    0.314
+ Ensemble member 5 MAE :    0.342
+ Ensemble member 6 MAE :    0.412
+ Ensemble member 7 MAE :    0.351
+ Ensemble member 8 MAE :    0.333
+ Ensemble total    MAE :    0.271
+
+Evaluating Ind with AP-Net
+ Ensemble member 1 MAE :    0.291
+ Ensemble member 2 MAE :    0.300
+ Ensemble member 3 MAE :    0.271
+ Ensemble member 4 MAE :    0.267
+ Ensemble member 5 MAE :    0.268
+ Ensemble member 6 MAE :    0.300
+ Ensemble member 7 MAE :    0.281
+ Ensemble member 8 MAE :    0.306
+ Ensemble total    MAE :    0.270
+
+Evaluating Disp with AP-Net
+ Ensemble member 1 MAE :    0.073
+ Ensemble member 2 MAE :    0.082
+ Ensemble member 3 MAE :    0.071
+ Ensemble member 4 MAE :    0.087
+ Ensemble member 5 MAE :    0.097
+ Ensemble member 6 MAE :    0.084
+ Ensemble member 7 MAE :    0.071
+ Ensemble member 8 MAE :    0.087
+ Ensemble total    MAE :    0.067
