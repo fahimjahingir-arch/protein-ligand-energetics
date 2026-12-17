@@ -6,7 +6,8 @@
 energies match SAPT0/jun-cc-pVDZ references across dimer types and separations - in total, and
 component by component?
 
-**Status: M0-M3 complete; REPORT.md still to write.**
+**Status: complete.** M0-M4 done; see [`REPORT.md`](REPORT.md) for the full write-up and
+[`docs/INTERVIEW.md`](docs/INTERVIEW.md) for the decisions behind it.
 
 **M2:** AP-Net's total-energy MAE on S66x8 is 1.172 kcal/mol, compared with 3.955 for predicting
 zero. Most of that error is a bias, toward underbinding. The model also fails on hydrogen-bonded
