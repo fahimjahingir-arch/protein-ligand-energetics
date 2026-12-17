@@ -6,8 +6,18 @@
 energies match SAPT0/jun-cc-pVDZ references across dimer types and separations - in total, and
 component by component?
 
-**Status: M0 (feasibility gate) complete; M1 overlap check complete. No benchmark result yet,
-and none is claimed.**
+**Status: M0-M3 complete; REPORT.md still to write.**
+
+**M2:** AP-Net's total-energy MAE on S66x8 is 1.172 kcal/mol, compared with 3.955 for predicting
+zero. Most of that error is a bias, toward underbinding. The model also fails on hydrogen-bonded
+dimers whose monomers it never saw: the error there is 48% of the interaction energy. Details:
+[`docs/M2_APNET.md`](docs/M2_APNET.md).
+
+**M3:** Psi4 was rerun on 28 published labels, chosen before any were computed. Every total
+reproduced to within 0.017 kcal/mol, so the labels are sharp enough to support M2's failure
+claims: on those rows AP-Net's error is at least 807x the residual. One M2 reading is withdrawn.
+Dispersion error does *not* sit on the label floor; it is a median 30x the dispersion residual.
+Details: [`docs/M3_REPRODUCTION.md`](docs/M3_REPRODUCTION.md).
 
 **M1 overlap check: S66x8 is out-of-sample.** AP-Net's shipped training and validation data
 hold 9,976 dimers. 10 of the 66 S66 dimers have their monomer pair in that data, but **none of
@@ -179,9 +189,8 @@ weights are not covered by it.
 
 ## What is still open
 
-- **M1 (rest):** provenance manifest with checksums, unit and geometry preparation, and
-  tests. The overlap question that was M1's first task is answered above: no geometric
-  near-duplicates, so the benchmark question stands, with the category confound to control.
-- **M2:** AP-Net inference over the dataset through its own featuriser, with baselines.
-- **M3:** a Psi4 SAPT0 reproduction subset, sized by the budget the gate measured, with full
-  inputs and outputs committed.
+- **REPORT.md** and an interview cheat sheet, which bring M0-M3 together.
+- The open issues: the dispersion anomaly (#1, which M3 shows is not a label artefact), the
+  three-dimer limit (#2) and the unverified weights (#3).
+- One finding from M3 is still unexplained. The local dispersion is more negative than the
+  published label on all 28 recomputed rows.

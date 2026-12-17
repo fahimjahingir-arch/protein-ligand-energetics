@@ -13,7 +13,9 @@ back as JSON, so selection and scoring are testable without a quantum-chemistry 
 from __future__ import annotations
 
 import math
+import re
 from dataclasses import dataclass
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -96,6 +98,19 @@ def fit_cost_model(n_atoms: list[int], seconds: list[float]) -> dict:
 
 def predict_seconds(model: dict, n_atoms) -> np.ndarray:
     return model["a"] * np.asarray(n_atoms, dtype=float) ** model["p"]
+
+
+_NBF = re.compile(r"Number of basis functions:\s+(\d+)")
+
+
+def basis_functions(out_file: Path) -> int | None:
+    """The dimer-centred basis size from a Psi4 output file: the first count it reports,
+    which belongs to the dimer SCF. SAPT0 cost follows this, not the atom count."""
+    out_file = Path(out_file)
+    if not out_file.exists():
+        return None
+    m = _NBF.search(out_file.read_text(encoding="utf-8", errors="replace"))
+    return int(m.group(1)) if m else None
 
 
 # --------------------------------------------------------------------------- scoring

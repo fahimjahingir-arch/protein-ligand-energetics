@@ -131,3 +131,12 @@ def test_summarise_counts_dimers_and_takes_abs():
     assert s["max_abs_res_total"] == pytest.approx(0.01)
     assert s["median_abs_res_total"] == pytest.approx((0.01 + 0.00001) / 2)
     assert s["apnet_mae_total"] == pytest.approx(0.35)
+
+
+def test_basis_functions_reads_first_count(tmp_path):
+    f = tmp_path / "x.out"
+    f.write_text("  Number of basis functions: 328\n ...\n  Number of basis functions: 164\n")
+    assert R.basis_functions(f) == 328
+    assert R.basis_functions(tmp_path / "missing.out") is None
+    (tmp_path / "empty.out").write_text("no count here")
+    assert R.basis_functions(tmp_path / "empty.out") is None
