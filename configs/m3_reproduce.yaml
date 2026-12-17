@@ -1,0 +1,42 @@
+# M3: recompute a subset of published S66x8 SAPT0 labels with Psi4.
+#
+# The subset is chosen by what M2 claimed, not by what is cheap, and it is frozen (written to
+# results/m3/subset.csv and committed) before any of it is computed, so the choice cannot drift
+# toward rows that turn out to reproduce well.
+use_wsl: true
+psi4_python: /home/fahimresearch/githero/b3/envs/psi4/bin/python
+apnet_python: /home/fahimresearch/githero/b3/envs/apnet/bin/python
+# Run-time download location, expressed through ${PLE_RAW} as in the M1 configs; the WSL path
+# is derived from it by the runner.
+apnet_repo: ${PLE_RAW}/src/zachglick-AP-Net-e477fff
+benchmark: s66x8
+curated: results/m1/curated_s66x8.csv
+apnet_errors: results/m2/per_row_errors_with_labels.csv
+threads: 12
+memory: 8 GB
+psi4_timeout: 3600
+# M0's three measured runs, used only to size this one before it starts.
+timings_from: results/m0/crosscheck.json
+
+strata:
+  - name: hbond_unseen
+    reason: >-
+      M2's strongest claim (issue #2): AP-Net misses the hydrogen-bonded dimers built from
+      monomers absent from training by ~48% of the interaction energy. All four dimers in the
+      unseen and one-monomer-seen hbond cells; 0.90x added because that is where the absolute
+      miss is largest.
+    dimers: [AcOHAcOH, AcOHUracil, UracilUracilBP, AcNH2Uracil]
+    separations: ["090", "100", "200"]
+  - name: dispersion_both_seen
+    reason: >-
+      M2's anomaly (issue #1): the worst relative error anywhere is dispersion with both
+      monomers seen. If these labels are themselves soft, the anomaly is the labels'.
+      All five dimers in the cell.
+    dimers: [BenzeneBenzenepipi, PyridinePyridinepipi, BenzenePyridinepipi, BenzeneEthene, PyridineEthene]
+    separations: ["100", "200"]
+  - name: control
+    reason: >-
+      Rows where AP-Net does well, so the residual is not measured only where the model fails:
+      two pair-seen hydrogen bonds and the lowest-relative-error dispersion dimer in the set.
+    dimers: [MeOHMeOH, PeptideWater, UracilUracilpipi]
+    separations: ["100", "200"]
