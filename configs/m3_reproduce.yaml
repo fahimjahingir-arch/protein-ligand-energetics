@@ -13,7 +13,7 @@ benchmark: s66x8
 curated: results/m1/curated_s66x8.csv
 apnet_errors: results/m2/per_row_errors_with_labels.csv
 threads: 12
-memory: 8 GB
+memory: 8GB
 psi4_timeout: 3600
 # M0's three measured runs, used only to size this one before it starts.
 timings_from: results/m0/crosscheck.json

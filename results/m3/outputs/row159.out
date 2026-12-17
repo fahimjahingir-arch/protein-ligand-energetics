@@ -1,0 +1,1015 @@
+
+Scratch directory: /tmp/
+   => Loading Basis Set <=
+
+    Name: JUN-CC-PVDZ
+    Role: ORBITAL
+    Keyword: BASIS
+    atoms 1, 5, 9, 13       entry C          line   164 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 2-3, 10-11        entry O          line   232 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 4, 6-8, 12, 14-16 entry H          line    36 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+
+   => Loading Basis Set <=
+
+    Name: JUN-CC-PVDZ
+    Role: ORBITAL
+    Keyword: BASIS
+    atoms 1, 5, 9, 13       entry C          line   164 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 2-3, 10-11        entry O          line   232 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 4, 6-8, 12, 14-16 entry H          line    36 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+
+
+  //>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>//
+  //              Dimer HF             //
+  //<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<//
+
+   => Libint2 <=
+
+    Primary   basis highest AM E, G, H:  7, 6, 4
+    Auxiliary basis highest AM E, G, H:  7, 7, 6
+    Onebody   basis highest AM E, G, H:  -, -, -
+    Solid Harmonics ordering:            Gaussian
+
+*** tstart() called on FahimsLaptop
+*** at Thu Dec 17 11:37:26 2026
+
+   => Loading Basis Set <=
+
+    Name: JUN-CC-PVDZ
+    Role: ORBITAL
+    Keyword: BASIS
+    atoms 1, 5, 9, 13       entry C          line   164 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 2-3, 10-11        entry O          line   232 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 4, 6-8, 12, 14-16 entry H          line    36 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+
+
+         ---------------------------------------------------------
+                                   SCF
+               by Justin Turney, Rob Parrish, Andy Simmonett
+                          and Daniel G. A. Smith
+                              RHF Reference
+                       12 Threads,   7629 MiB Core
+         ---------------------------------------------------------
+
+  ==> Geometry <==
+
+    Molecular point group: c1
+    Full point group: C1
+
+    Geometry (in Angstrom), charge = 0, multiplicity = 1:
+
+       Center              X                  Y                   Z               Mass       
+    ------------   -----------------  -----------------  -----------------  -----------------
+         C           -1.061709200000     1.297140570000     0.292060000000    12.000000000000
+         O           -0.358161120000     2.270458610000     0.531812670000    15.994914619570
+         O           -0.589303520000     0.094917760000     0.003788810000    15.994914619570
+         H            0.404435660000     0.127722620000     0.018411840000     1.007825032230
+         C           -2.558427800000     1.342549820000     0.296257320000    12.000000000000
+         H           -2.895997980000     2.347464000000     0.518316340000     1.007825032230
+         H           -2.932889280000     1.022390450000    -0.672995550000     1.007825032230
+         H           -2.937211960000     0.644910430000     1.039557080000     1.007825032230
+         C            4.491175550000     1.115950060000     0.284207580000    12.000000000000
+         O            3.787557180000     0.142635570000     0.044419980000    15.994914619570
+         O            4.018749210000     2.318385450000     0.571986050000    15.994914619570
+         H            3.024960670000     2.285487210000     0.557585550000     1.007825032230
+         C            5.987888000000     1.070047310000     0.282243180000    12.000000000000
+         H            6.325467560000     0.068728120000     0.044717690000     1.007825032230
+         H            6.369386540000     1.780400250000    -0.447225710000     1.007825032230
+         H            6.359404310000     1.372741830000     1.258298540000     1.007825032230
+
+  Running in c1 symmetry.
+
+  Rotational constants: A =      0.07545  B =      0.01146  C =      0.00998 [cm^-1]
+  Rotational constants: A =   2262.01710  B =    343.52686  C =    299.33195 [MHz]
+  Nuclear repulsion =  338.739213388508688
+
+  Charge       = 0
+  Multiplicity = 1
+  Electrons    = 64
+  Nalpha       = 32
+  Nbeta        = 32
+
+  ==> Algorithm <==
+
+  SCF Algorithm Type is DF.
+  DIIS enabled.
+  MOM disabled.
+  Fractional occupation disabled.
+  Guess Type is SAD.
+  Energy threshold   = 1.00e-08
+  Density threshold  = 1.00e-08
+  Integral threshold = 1.00e-12
+
+  ==> Primary Basis <==
+
+  Basis Set: JUN-CC-PVDZ
+    Blend: JUN-CC-PVDZ
+    Number of shells: 88
+    Number of basis functions: 184
+    Number of Cartesian functions: 192
+    Spherical Harmonics?: true
+    Max angular momentum: 2
+
+   => Loading Basis Set <=
+
+    Name: (JUN-CC-PVDZ AUX)
+    Role: JKFIT
+    Keyword: DF_BASIS_SCF
+    atoms 1, 5, 9, 13       entry C          line   146 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 2-3, 10-11        entry O          line   258 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 4, 6-8, 12, 14-16 entry H          line    70 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+
+  ==> Integral Setup <==
+
+  DFHelper Memory: AOs need 0.179 GiB; user supplied 5.588 GiB. 
+  SCF_SUBTYPE=INCORE selected. In-core MEM_DF algorithm will be used.
+  Using in-core AOs.
+
+  ==> MemDFJK: Density-Fitted J/K Matrices <==
+
+    J tasked:                   Yes
+    K tasked:                   Yes
+    wK tasked:                   No
+    OpenMP threads:              12
+    Memory [MiB]:              5722
+    Algorithm:                 Core
+    Schwarz Cutoff:           1E-12
+    Mask sparsity (%):      19.6184
+    Fitting Condition:        1E-10
+
+   => Auxiliary Basis Set <=
+
+  Basis Set: (JUN-CC-PVDZ AUX)
+    Blend: JUN-CC-PVDZ-JKFIT
+    Number of shells: 288
+    Number of basis functions: 816
+    Number of Cartesian functions: 928
+    Spherical Harmonics?: true
+    Max angular momentum: 3
+
+  Minimum eigenvalue in the overlap matrix is 1.5990715776E-04.
+  Reciprocal condition number of the overlap matrix is 2.0030756975E-05.
+    Using symmetric orthogonalization.
+
+  ==> Pre-Iterations <==
+
+  SCF Guess: Superposition of Atomic Densities via on-the-fly atomic UHF (no occupation information).
+
+   -------------------------
+    Irrep   Nso     Nmo    
+   -------------------------
+     A        184     184 
+   -------------------------
+    Total     184     184
+   -------------------------
+
+  ==> Iterations <==
+
+                           Total Energy        Delta E     RMS |[F,P]|
+
+   @DF-RHF iter SAD:  -453.97763027826306   -4.53978e+02   0.00000e+00 
+   @DF-RHF iter   1:  -455.37792745346695   -1.40030e+00   4.38328e-03 DIIS/ADIIS
+   @DF-RHF iter   2:  -455.59748067438949   -2.19553e-01   2.62554e-03 DIIS/ADIIS
+   @DF-RHF iter   3:  -455.67948149345312   -8.20008e-02   4.73893e-04 DIIS/ADIIS
+   @DF-RHF iter   4:  -455.68391197684724   -4.43048e-03   1.91001e-04 DIIS/ADIIS
+   @DF-RHF iter   5:  -455.68475490324033   -8.42926e-04   4.59413e-05 DIIS
+   @DF-RHF iter   6:  -455.68482258038705   -6.76771e-05   2.15194e-05 DIIS
+   @DF-RHF iter   7:  -455.68484035038375   -1.77700e-05   7.02606e-06 DIIS
+   @DF-RHF iter   8:  -455.68484304605107   -2.69567e-06   2.08987e-06 DIIS
+   @DF-RHF iter   9:  -455.68484329680422   -2.50753e-07   4.18100e-07 DIIS
+   @DF-RHF iter  10:  -455.68484330523586   -8.43164e-09   8.22356e-08 DIIS
+   @DF-RHF iter  11:  -455.68484330549524   -2.59377e-10   2.15977e-08 DIIS
+   @DF-RHF iter  12:  -455.68484330551314   -1.79057e-11   8.83227e-09 DIIS
+  Energy and wave function converged.
+
+
+  ==> Post-Iterations <==
+
+    Orbital Energies [Eh]
+    ---------------------
+
+    Doubly Occupied:                                                      
+
+       1A    -20.630602     2A    -20.630598     3A    -20.558326  
+       4A    -20.558308     5A    -11.399784     6A    -11.399767  
+       7A    -11.252222     8A    -11.252218     9A     -1.477118  
+      10A     -1.477023    11A     -1.362764    12A     -1.362670  
+      13A     -1.031637    14A     -1.031525    15A     -0.835574  
+      16A     -0.834995    17A     -0.709894    18A     -0.708607  
+      19A     -0.685180    20A     -0.684726    21A     -0.656763  
+      22A     -0.656633    23A     -0.581442    24A     -0.581155  
+      25A     -0.574067    26A     -0.572831    27A     -0.564248  
+      28A     -0.564169    29A     -0.480887    30A     -0.480675  
+      31A     -0.456805    32A     -0.454259  
+
+    Virtual:                                                              
+
+      33A      0.057213    34A      0.061209    35A      0.075866  
+      36A      0.092394    37A      0.092757    38A      0.102328  
+      39A      0.103014    40A      0.110643    41A      0.115430  
+      42A      0.116694    43A      0.137109    44A      0.143120  
+      45A      0.151731    46A      0.165259    47A      0.177468  
+      48A      0.195753    49A      0.205896    50A      0.214177  
+      51A      0.223257    52A      0.226087    53A      0.234911  
+      54A      0.245403    55A      0.250020    56A      0.256465  
+      57A      0.275885    58A      0.277161    59A      0.302250  
+      60A      0.307229    61A      0.310250    62A      0.320740  
+      63A      0.340003    64A      0.341245    65A      0.347984  
+      66A      0.348573    67A      0.356173    68A      0.361117  
+      69A      0.402153    70A      0.402839    71A      0.417455  
+      72A      0.433743    73A      0.454935    74A      0.467078  
+      75A      0.486768    76A      0.489868    77A      0.578720  
+      78A      0.583584    79A      0.649004    80A      0.664061  
+      81A      0.724115    82A      0.726286    83A      0.761818  
+      84A      0.779066    85A      0.812541    86A      0.816002  
+      87A      0.838054    88A      0.843362    89A      0.851247  
+      90A      0.873549    91A      0.875720    92A      0.877115  
+      93A      0.921370    94A      0.928375    95A      0.936342  
+      96A      0.953171    97A      1.035330    98A      1.074090  
+      99A      1.096367   100A      1.097321   101A      1.141236  
+     102A      1.142871   103A      1.160193   104A      1.196728  
+     105A      1.307984   106A      1.325511   107A      1.369429  
+     108A      1.373542   109A      1.391934   110A      1.396424  
+     111A      1.431453   112A      1.444283   113A      1.472837  
+     114A      1.484682   115A      1.505359   116A      1.517372  
+     117A      1.523951   118A      1.534385   119A      1.544322  
+     120A      1.563462   121A      1.564258   122A      1.569178  
+     123A      1.615149   124A      1.618810   125A      1.656122  
+     126A      1.656443   127A      1.701333   128A      1.704833  
+     129A      1.770033   130A      1.773780   131A      1.897795  
+     132A      1.900440   133A      1.931652   134A      1.931844  
+     135A      1.938609   136A      1.942489   137A      1.964092  
+     138A      1.988580   139A      2.023649   140A      2.028969  
+     141A      2.117954   142A      2.120683   143A      2.121404  
+     144A      2.124748   145A      2.218122   146A      2.219868  
+     147A      2.265267   148A      2.270768   149A      2.414449  
+     150A      2.418747   151A      2.444104   152A      2.454108  
+     153A      2.460943   154A      2.462370   155A      2.565523  
+     156A      2.567252   157A      2.610792   158A      2.615785  
+     159A      2.780001   160A      2.781183   161A      2.828052  
+     162A      2.830610   163A      2.873719   164A      2.874929  
+     165A      2.973536   166A      2.973620   167A      3.044967  
+     168A      3.045294   169A      3.178319   170A      3.178404  
+     171A      3.285399   172A      3.285544   173A      3.469852  
+     174A      3.471922   175A      3.536642   176A      3.537237  
+     177A      3.661851   178A      3.671931   179A      3.869848  
+     180A      3.873718   181A      3.946744   182A      3.970174  
+     183A      4.137618   184A      4.156302  
+
+    Final Occupation by Irrep:
+              A 
+    DOCC [    32 ]
+    NA   [    32 ]
+    NB   [    32 ]
+
+  @DF-RHF Final Energy:  -455.68484330551314
+
+   => Energetics <=
+
+    Nuclear Repulsion Energy =            338.7392133885086878
+    One-Electron Energy =               -1295.8331688249556919
+    Two-Electron Energy =                 501.4091121309338632
+    Total Energy =                       -455.6848433055131409
+
+Computation Completed
+
+
+Properties will be evaluated at   0.000000,   0.000000,   0.000000 [a0]
+
+Properties computed using the SCF density matrix
+
+
+ Multipole Moments:
+
+ ------------------------------------------------------------------------------------
+     Multipole            Electronic (a.u.)      Nuclear  (a.u.)        Total (a.u.)
+ ------------------------------------------------------------------------------------
+
+ L = 1.  Multiply by 2.5417464519 to convert [e a0] to [Debye]
+ Dipole X            :       -207.3818864          207.3820388            0.0001524
+ Dipole Y            :       -145.9160316          145.9154874           -0.0005443
+ Dipole Z            :        -34.8850540           34.8868658            0.0018118
+ Magnitude           :                                                    0.0018980
+
+ ------------------------------------------------------------------------------------
+
+*** tstop() called on FahimsLaptop at Thu Dec 17 11:37:34 2026
+Module time:
+	user time   =      84.49 seconds =       1.41 minutes
+	system time =       6.03 seconds =       0.10 minutes
+	total time  =          8 seconds =       0.13 minutes
+Total time:
+	user time   =      84.49 seconds =       1.41 minutes
+	system time =       6.03 seconds =       0.10 minutes
+	total time  =          8 seconds =       0.13 minutes
+
+  //>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>//
+  //            Monomer A HF           //
+  //<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<//
+
+   => Libint2 <=
+
+    Primary   basis highest AM E, G, H:  7, 6, 4
+    Auxiliary basis highest AM E, G, H:  7, 7, 6
+    Onebody   basis highest AM E, G, H:  -, -, -
+    Solid Harmonics ordering:            Gaussian
+
+*** tstart() called on FahimsLaptop
+*** at Thu Dec 17 11:37:34 2026
+
+   => Loading Basis Set <=
+
+    Name: JUN-CC-PVDZ
+    Role: ORBITAL
+    Keyword: BASIS
+    atoms 1, 5, 9, 13       entry C          line   164 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 2-3, 10-11        entry O          line   232 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 4, 6-8, 12, 14-16 entry H          line    36 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+
+
+         ---------------------------------------------------------
+                                   SCF
+               by Justin Turney, Rob Parrish, Andy Simmonett
+                          and Daniel G. A. Smith
+                              RHF Reference
+                       12 Threads,   7629 MiB Core
+         ---------------------------------------------------------
+
+  ==> Geometry <==
+
+    Molecular point group: c1
+    Full point group: C1
+
+    Geometry (in Angstrom), charge = 0, multiplicity = 1:
+
+       Center              X                  Y                   Z               Mass       
+    ------------   -----------------  -----------------  -----------------  -----------------
+         C           -1.061709200000     1.297140570000     0.292060000000    12.000000000000
+         O           -0.358161120000     2.270458610000     0.531812670000    15.994914619570
+         O           -0.589303520000     0.094917760000     0.003788810000    15.994914619570
+         H            0.404435660000     0.127722620000     0.018411840000     1.007825032230
+         C           -2.558427800000     1.342549820000     0.296257320000    12.000000000000
+         H           -2.895997980000     2.347464000000     0.518316340000     1.007825032230
+         H           -2.932889280000     1.022390450000    -0.672995550000     1.007825032230
+         H           -2.937211960000     0.644910430000     1.039557080000     1.007825032230
+      Gh(C)           4.491175550000     1.115950060000     0.284207580000    12.000000000000
+      Gh(O)           3.787557180000     0.142635570000     0.044419980000    15.994914619570
+      Gh(O)           4.018749210000     2.318385450000     0.571986050000    15.994914619570
+      Gh(H)           3.024960670000     2.285487210000     0.557585550000     1.007825032230
+      Gh(C)           5.987888000000     1.070047310000     0.282243180000    12.000000000000
+      Gh(H)           6.325467560000     0.068728120000     0.044717690000     1.007825032230
+      Gh(H)           6.369386540000     1.780400250000    -0.447225710000     1.007825032230
+      Gh(H)           6.359404310000     1.372741830000     1.258298540000     1.007825032230
+
+  Running in c1 symmetry.
+
+  Rotational constants: A =      0.07545  B =      0.01146  C =      0.00998 [cm^-1]
+  Rotational constants: A =   2262.01710  B =    343.52686  C =    299.33195 [MHz]
+  Nuclear repulsion =  121.353542641330549
+
+  Charge       = 0
+  Multiplicity = 1
+  Electrons    = 32
+  Nalpha       = 16
+  Nbeta        = 16
+
+  ==> Algorithm <==
+
+  SCF Algorithm Type is DF.
+  DIIS enabled.
+  MOM disabled.
+  Fractional occupation disabled.
+  Guess Type is SAD.
+  Energy threshold   = 1.00e-08
+  Density threshold  = 1.00e-08
+  Integral threshold = 1.00e-12
+
+  ==> Primary Basis <==
+
+  Basis Set: JUN-CC-PVDZ
+    Blend: JUN-CC-PVDZ
+    Number of shells: 88
+    Number of basis functions: 184
+    Number of Cartesian functions: 192
+    Spherical Harmonics?: true
+    Max angular momentum: 2
+
+   => Loading Basis Set <=
+
+    Name: (JUN-CC-PVDZ AUX)
+    Role: JKFIT
+    Keyword: DF_BASIS_SCF
+    atoms 1, 5, 9, 13       entry C          line   146 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 2-3, 10-11        entry O          line   258 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 4, 6-8, 12, 14-16 entry H          line    70 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+
+  ==> Integral Setup <==
+
+  DFHelper Memory: AOs need 0.179 GiB; user supplied 5.588 GiB. 
+  SCF_SUBTYPE=INCORE selected. In-core MEM_DF algorithm will be used.
+  Using in-core AOs.
+
+  ==> MemDFJK: Density-Fitted J/K Matrices <==
+
+    J tasked:                   Yes
+    K tasked:                   Yes
+    wK tasked:                   No
+    OpenMP threads:              12
+    Memory [MiB]:              5722
+    Algorithm:                 Core
+    Schwarz Cutoff:           1E-12
+    Mask sparsity (%):      19.6184
+    Fitting Condition:        1E-10
+
+   => Auxiliary Basis Set <=
+
+  Basis Set: (JUN-CC-PVDZ AUX)
+    Blend: JUN-CC-PVDZ-JKFIT
+    Number of shells: 288
+    Number of basis functions: 816
+    Number of Cartesian functions: 928
+    Spherical Harmonics?: true
+    Max angular momentum: 3
+
+  Minimum eigenvalue in the overlap matrix is 1.5990715776E-04.
+  Reciprocal condition number of the overlap matrix is 2.0030756975E-05.
+    Using symmetric orthogonalization.
+
+  ==> Pre-Iterations <==
+
+  SCF Guess: Superposition of Atomic Densities via on-the-fly atomic UHF (no occupation information).
+
+   -------------------------
+    Irrep   Nso     Nmo    
+   -------------------------
+     A        184     184 
+   -------------------------
+    Total     184     184
+   -------------------------
+
+  ==> Iterations <==
+
+                           Total Energy        Delta E     RMS |[F,P]|
+
+   @DF-RHF iter SAD:  -226.98726977875711   -2.26987e+02   0.00000e+00 
+   @DF-RHF iter   1:  -227.68327677993361   -6.96007e-01   3.11742e-03 DIIS/ADIIS
+   @DF-RHF iter   2:  -227.79397252831038   -1.10696e-01   1.89576e-03 DIIS/ADIIS
+   @DF-RHF iter   3:  -227.83674980518512   -4.27773e-02   3.39507e-04 DIIS/ADIIS
+   @DF-RHF iter   4:  -227.83903375478417   -2.28395e-03   1.38643e-04 DIIS/ADIIS
+   @DF-RHF iter   5:  -227.83948132523034   -4.47570e-04   3.36518e-05 DIIS
+   @DF-RHF iter   6:  -227.83951784994278   -3.65247e-05   1.56486e-05 DIIS
+   @DF-RHF iter   7:  -227.83952745450418   -9.60456e-06   5.20627e-06 DIIS
+   @DF-RHF iter   8:  -227.83952889915511   -1.44465e-06   1.54055e-06 DIIS
+   @DF-RHF iter   9:  -227.83952903364323   -1.34488e-07   3.05814e-07 DIIS
+   @DF-RHF iter  10:  -227.83952903816353   -4.52030e-09   5.90195e-08 DIIS
+   @DF-RHF iter  11:  -227.83952903830021   -1.36680e-10   1.40212e-08 DIIS
+   @DF-RHF iter  12:  -227.83952903830865   -8.44125e-12   3.68591e-09 DIIS
+  Energy and wave function converged.
+
+
+  ==> Post-Iterations <==
+
+    Orbital Energies [Eh]
+    ---------------------
+
+    Doubly Occupied:                                                      
+
+       1A    -20.633573     2A    -20.556010     3A    -11.398387  
+       4A    -11.252221     5A     -1.478401     6A     -1.361497  
+       7A     -1.031589     8A     -0.837505     9A     -0.708240  
+      10A     -0.684723    11A     -0.657526    12A     -0.580860  
+      13A     -0.573949    14A     -0.565260    15A     -0.478940  
+      16A     -0.453157  
+
+    Virtual:                                                              
+
+      17A      0.038240    18A      0.055204    19A      0.064918  
+      20A      0.077545    21A      0.083120    22A      0.095034  
+      23A      0.099709    24A      0.104229    25A      0.114071  
+      26A      0.115767    27A      0.132034    28A      0.144359  
+      29A      0.145715    30A      0.172705    31A      0.179462  
+      32A      0.181937    33A      0.204571    34A      0.205522  
+      35A      0.213678    36A      0.228494    37A      0.231054  
+      38A      0.239329    39A      0.242853    40A      0.253673  
+      41A      0.255056    42A      0.258582    43A      0.273063  
+      44A      0.292512    45A      0.303487    46A      0.319230  
+      47A      0.328406    48A      0.338246    49A      0.345988  
+      50A      0.355044    51A      0.360795    52A      0.372904  
+      53A      0.397099    54A      0.407939    55A      0.424577  
+      56A      0.436951    57A      0.482052    58A      0.507919  
+      59A      0.514743    60A      0.525283    61A      0.579633  
+      62A      0.594213    63A      0.607786    64A      0.621017  
+      65A      0.640055    66A      0.648818    67A      0.667103  
+      68A      0.725344    69A      0.770297    70A      0.800157  
+      71A      0.828378    72A      0.829864    73A      0.840849  
+      74A      0.870779    75A      0.878582    76A      0.879797  
+      77A      0.920850    78A      0.944264    79A      0.946419  
+      80A      1.004386    81A      1.038961    82A      1.066470  
+      83A      1.079818    84A      1.096942    85A      1.142337  
+      86A      1.174755    87A      1.214359    88A      1.295983  
+      89A      1.319248    90A      1.368996    91A      1.393212  
+      92A      1.439857    93A      1.484961    94A      1.514993  
+      95A      1.535241    96A      1.548742    97A      1.560308  
+      98A      1.565174    99A      1.582360   100A      1.611182  
+     101A      1.656169   102A      1.700373   103A      1.704593  
+     104A      1.728698   105A      1.769062   106A      1.872847  
+     107A      1.900196   108A      1.931718   109A      1.934335  
+     110A      1.942481   111A      1.969039   112A      1.975413  
+     113A      1.987416   114A      2.005844   115A      2.008439  
+     116A      2.027999   117A      2.044912   118A      2.058209  
+     119A      2.095860   120A      2.118694   121A      2.122249  
+     122A      2.137688   123A      2.214875   124A      2.219253  
+     125A      2.262146   126A      2.267304   127A      2.299310  
+     128A      2.393316   129A      2.413995   130A      2.443908  
+     131A      2.455096   132A      2.461892   133A      2.481299  
+     134A      2.497934   135A      2.566585   136A      2.613400  
+     137A      2.637991   138A      2.659048   139A      2.780635  
+     140A      2.817076   141A      2.829557   142A      2.870751  
+     143A      2.874049   144A      2.899270   145A      2.975415  
+     146A      3.048055   147A      3.066758   148A      3.139024  
+     149A      3.174384   150A      3.179089   151A      3.284622  
+     152A      3.290678   153A      3.438574   154A      3.470240  
+     155A      3.534545   156A      3.538460   157A      3.644839  
+     158A      3.665610   159A      3.872640   160A      3.960245  
+     161A      4.143522   162A      4.177294   163A      4.195575  
+     164A      4.447117   165A      4.569119   166A      4.578955  
+     167A      4.648800   168A      4.768482   169A      5.020082  
+     170A      5.079492   171A      5.092077   172A      5.179680  
+     173A      5.370828   174A      5.530912   175A      5.626194  
+     176A      5.636755   177A      5.751555   178A      6.217906  
+     179A      6.707361   180A      6.882279   181A     18.289620  
+     182A     18.588857   183A     33.476146   184A     33.538739  
+
+    Final Occupation by Irrep:
+              A 
+    DOCC [    16 ]
+    NA   [    16 ]
+    NB   [    16 ]
+
+  @DF-RHF Final Energy:  -227.83952903830865
+
+   => Energetics <=
+
+    Nuclear Repulsion Energy =            121.3535426413305487
+    One-Electron Energy =                -551.8824702540803173
+    Two-Electron Energy =                 202.6893985744411282
+    Total Energy =                       -227.8395290383086547
+
+Computation Completed
+
+
+Properties will be evaluated at   0.000000,   0.000000,   0.000000 [a0]
+
+Properties computed using the SCF density matrix
+
+
+ Multipole Moments:
+
+ ------------------------------------------------------------------------------------
+     Multipole            Electronic (a.u.)      Nuclear  (a.u.)        Total (a.u.)
+ ------------------------------------------------------------------------------------
+
+ L = 1.  Multiply by 2.5417464519 to convert [e a0] to [Debye]
+ Dipole X            :         70.7327088          -71.1712483           -0.4385395
+ Dipole Y            :        -74.2548312           73.5172264           -0.7376048
+ Dipole Z            :        -16.6534580           16.4746427           -0.1788153
+ Magnitude           :                                                    0.8765573
+
+ ------------------------------------------------------------------------------------
+
+*** tstop() called on FahimsLaptop at Thu Dec 17 11:37:48 2026
+Module time:
+	user time   =     145.41 seconds =       2.42 minutes
+	system time =       8.31 seconds =       0.14 minutes
+	total time  =         14 seconds =       0.23 minutes
+Total time:
+	user time   =     231.34 seconds =       3.86 minutes
+	system time =      14.42 seconds =       0.24 minutes
+	total time  =         22 seconds =       0.37 minutes
+
+  //>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>//
+  //            Monomer B HF           //
+  //<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<//
+
+   => Libint2 <=
+
+    Primary   basis highest AM E, G, H:  7, 6, 4
+    Auxiliary basis highest AM E, G, H:  7, 7, 6
+    Onebody   basis highest AM E, G, H:  -, -, -
+    Solid Harmonics ordering:            Gaussian
+
+*** tstart() called on FahimsLaptop
+*** at Thu Dec 17 11:37:48 2026
+
+   => Loading Basis Set <=
+
+    Name: JUN-CC-PVDZ
+    Role: ORBITAL
+    Keyword: BASIS
+    atoms 1, 5, 9, 13       entry C          line   164 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 2-3, 10-11        entry O          line   232 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 4, 6-8, 12, 14-16 entry H          line    36 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+
+
+         ---------------------------------------------------------
+                                   SCF
+               by Justin Turney, Rob Parrish, Andy Simmonett
+                          and Daniel G. A. Smith
+                              RHF Reference
+                       12 Threads,   7629 MiB Core
+         ---------------------------------------------------------
+
+  ==> Geometry <==
+
+    Molecular point group: c1
+    Full point group: C1
+
+    Geometry (in Angstrom), charge = 0, multiplicity = 1:
+
+       Center              X                  Y                   Z               Mass       
+    ------------   -----------------  -----------------  -----------------  -----------------
+      Gh(C)          -1.061709200000     1.297140570000     0.292060000000    12.000000000000
+      Gh(O)          -0.358161120000     2.270458610000     0.531812670000    15.994914619570
+      Gh(O)          -0.589303520000     0.094917760000     0.003788810000    15.994914619570
+      Gh(H)           0.404435660000     0.127722620000     0.018411840000     1.007825032230
+      Gh(C)          -2.558427800000     1.342549820000     0.296257320000    12.000000000000
+      Gh(H)          -2.895997980000     2.347464000000     0.518316340000     1.007825032230
+      Gh(H)          -2.932889280000     1.022390450000    -0.672995550000     1.007825032230
+      Gh(H)          -2.937211960000     0.644910430000     1.039557080000     1.007825032230
+         C            4.491175550000     1.115950060000     0.284207580000    12.000000000000
+         O            3.787557180000     0.142635570000     0.044419980000    15.994914619570
+         O            4.018749210000     2.318385450000     0.571986050000    15.994914619570
+         H            3.024960670000     2.285487210000     0.557585550000     1.007825032230
+         C            5.987888000000     1.070047310000     0.282243180000    12.000000000000
+         H            6.325467560000     0.068728120000     0.044717690000     1.007825032230
+         H            6.369386540000     1.780400250000    -0.447225710000     1.007825032230
+         H            6.359404310000     1.372741830000     1.258298540000     1.007825032230
+
+  Running in c1 symmetry.
+
+  Rotational constants: A =      0.07545  B =      0.01146  C =      0.00998 [cm^-1]
+  Rotational constants: A =   2262.01710  B =    343.52686  C =    299.33195 [MHz]
+  Nuclear repulsion =  121.350375565110511
+
+  Charge       = 0
+  Multiplicity = 1
+  Electrons    = 32
+  Nalpha       = 16
+  Nbeta        = 16
+
+  ==> Algorithm <==
+
+  SCF Algorithm Type is DF.
+  DIIS enabled.
+  MOM disabled.
+  Fractional occupation disabled.
+  Guess Type is SAD.
+  Energy threshold   = 1.00e-08
+  Density threshold  = 1.00e-08
+  Integral threshold = 1.00e-12
+
+  ==> Primary Basis <==
+
+  Basis Set: JUN-CC-PVDZ
+    Blend: JUN-CC-PVDZ
+    Number of shells: 88
+    Number of basis functions: 184
+    Number of Cartesian functions: 192
+    Spherical Harmonics?: true
+    Max angular momentum: 2
+
+   => Loading Basis Set <=
+
+    Name: (JUN-CC-PVDZ AUX)
+    Role: JKFIT
+    Keyword: DF_BASIS_SCF
+    atoms 1, 5, 9, 13       entry C          line   146 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 2-3, 10-11        entry O          line   258 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 4, 6-8, 12, 14-16 entry H          line    70 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+
+  ==> Integral Setup <==
+
+  DFHelper Memory: AOs need 0.179 GiB; user supplied 5.588 GiB. 
+  SCF_SUBTYPE=INCORE selected. In-core MEM_DF algorithm will be used.
+  Using in-core AOs.
+
+  ==> MemDFJK: Density-Fitted J/K Matrices <==
+
+    J tasked:                   Yes
+    K tasked:                   Yes
+    wK tasked:                   No
+    OpenMP threads:              12
+    Memory [MiB]:              5722
+    Algorithm:                 Core
+    Schwarz Cutoff:           1E-12
+    Mask sparsity (%):      19.6184
+    Fitting Condition:        1E-10
+
+   => Auxiliary Basis Set <=
+
+  Basis Set: (JUN-CC-PVDZ AUX)
+    Blend: JUN-CC-PVDZ-JKFIT
+    Number of shells: 288
+    Number of basis functions: 816
+    Number of Cartesian functions: 928
+    Spherical Harmonics?: true
+    Max angular momentum: 3
+
+  Minimum eigenvalue in the overlap matrix is 1.5990715776E-04.
+  Reciprocal condition number of the overlap matrix is 2.0030756975E-05.
+    Using symmetric orthogonalization.
+
+  ==> Pre-Iterations <==
+
+  SCF Guess: Superposition of Atomic Densities via on-the-fly atomic UHF (no occupation information).
+
+   -------------------------
+    Irrep   Nso     Nmo    
+   -------------------------
+     A        184     184 
+   -------------------------
+    Total     184     184
+   -------------------------
+
+  ==> Iterations <==
+
+                           Total Energy        Delta E     RMS |[F,P]|
+
+   @DF-RHF iter SAD:  -226.98702188016426   -2.26987e+02   0.00000e+00 
+   @DF-RHF iter   1:  -227.68326280699080   -6.96241e-01   3.11749e-03 DIIS/ADIIS
+   @DF-RHF iter   2:  -227.79395573509694   -1.10693e-01   1.89593e-03 DIIS/ADIIS
+   @DF-RHF iter   3:  -227.83674065358036   -4.27849e-02   3.39539e-04 DIIS/ADIIS
+   @DF-RHF iter   4:  -227.83902503914945   -2.28439e-03   1.38651e-04 DIIS/ADIIS
+   @DF-RHF iter   5:  -227.83947268988263   -4.47651e-04   3.36614e-05 DIIS
+   @DF-RHF iter   6:  -227.83950922992375   -3.65400e-05   1.56516e-05 DIIS
+   @DF-RHF iter   7:  -227.83951883982033   -9.60990e-06   5.20730e-06 DIIS
+   @DF-RHF iter   8:  -227.83952028516583   -1.44535e-06   1.54094e-06 DIIS
+   @DF-RHF iter   9:  -227.83952041972964   -1.34564e-07   3.05913e-07 DIIS
+   @DF-RHF iter  10:  -227.83952042425321   -4.52357e-09   5.90376e-08 DIIS
+   @DF-RHF iter  11:  -227.83952042439071   -1.37504e-10   1.40065e-08 DIIS
+   @DF-RHF iter  12:  -227.83952042439887   -8.15703e-12   3.66750e-09 DIIS
+  Energy and wave function converged.
+
+
+  ==> Post-Iterations <==
+
+    Orbital Energies [Eh]
+    ---------------------
+
+    Doubly Occupied:                                                      
+
+       1A    -20.633568     2A    -20.556027     3A    -11.398403  
+       4A    -11.252217     5A     -1.478347     6A     -1.361474  
+       7A     -1.031607     8A     -0.837471     9A     -0.708227  
+      10A     -0.684708    11A     -0.657510    12A     -0.580870  
+      13A     -0.573960    14A     -0.565273    15A     -0.478940  
+      16A     -0.453163  
+
+    Virtual:                                                              
+
+      17A      0.038241    18A      0.055203    19A      0.064917  
+      20A      0.077546    21A      0.083120    22A      0.095034  
+      23A      0.099709    24A      0.104227    25A      0.114071  
+      26A      0.115766    27A      0.132036    28A      0.144356  
+      29A      0.145716    30A      0.172692    31A      0.179464  
+      32A      0.181935    33A      0.204570    34A      0.205525  
+      35A      0.213676    36A      0.228494    37A      0.231050  
+      38A      0.239329    39A      0.242865    40A      0.253670  
+      41A      0.255056    42A      0.258583    43A      0.273043  
+      44A      0.292509    45A      0.303491    46A      0.319268  
+      47A      0.328388    48A      0.338252    49A      0.345984  
+      50A      0.355040    51A      0.360784    52A      0.372922  
+      53A      0.397095    54A      0.407946    55A      0.424558  
+      56A      0.436944    57A      0.482059    58A      0.507835  
+      59A      0.514852    60A      0.525294    61A      0.579574  
+      62A      0.594206    63A      0.607723    64A      0.621073  
+      65A      0.640046    66A      0.648799    67A      0.667095  
+      68A      0.725316    69A      0.770290    70A      0.800144  
+      71A      0.828384    72A      0.829855    73A      0.840866  
+      74A      0.870822    75A      0.879023    76A      0.879304  
+      77A      0.920823    78A      0.944282    79A      0.946409  
+      80A      1.004395    81A      1.038949    82A      1.066483  
+      83A      1.079826    84A      1.096978    85A      1.142336  
+      86A      1.174719    87A      1.214394    88A      1.295961  
+      89A      1.319237    90A      1.369014    91A      1.393260  
+      92A      1.439825    93A      1.485003    94A      1.515004  
+      95A      1.535244    96A      1.548752    97A      1.560304  
+      98A      1.565170    99A      1.582337   100A      1.611219  
+     101A      1.656140   102A      1.700419   103A      1.704577  
+     104A      1.728777   105A      1.769003   106A      1.872857  
+     107A      1.900249   108A      1.931795   109A      1.934251  
+     110A      1.942355   111A      1.969020   112A      1.975388  
+     113A      1.987462   114A      2.005835   115A      2.008476  
+     116A      2.028040   117A      2.044887   118A      2.058182  
+     119A      2.095939   120A      2.119845   121A      2.121023  
+     122A      2.137651   123A      2.214857   124A      2.219269  
+     125A      2.262100   126A      2.267279   127A      2.299328  
+     128A      2.393274   129A      2.414139   130A      2.444283  
+     131A      2.455063   132A      2.461467   133A      2.481265  
+     134A      2.497933   135A      2.566649   136A      2.613347  
+     137A      2.638008   138A      2.659056   139A      2.780690  
+     140A      2.817063   141A      2.829713   142A      2.870636  
+     143A      2.874152   144A      2.899338   145A      2.975400  
+     146A      3.048024   147A      3.066728   148A      3.138954  
+     149A      3.174369   150A      3.179081   151A      3.284555  
+     152A      3.290769   153A      3.438596   154A      3.470165  
+     155A      3.534592   156A      3.538337   157A      3.644770  
+     158A      3.665503   159A      3.872519   160A      3.960165  
+     161A      4.143451   162A      4.177307   163A      4.195582  
+     164A      4.447165   165A      4.569116   166A      4.579076  
+     167A      4.648840   168A      4.768553   169A      5.020101  
+     170A      5.078900   171A      5.092160   172A      5.179640  
+     173A      5.370968   174A      5.530943   175A      5.626193  
+     176A      5.636830   177A      5.751575   178A      6.218154  
+     179A      6.707679   180A      6.882616   181A     18.289645  
+     182A     18.588877   183A     33.476160   184A     33.538765  
+
+    Final Occupation by Irrep:
+              A 
+    DOCC [    16 ]
+    NA   [    16 ]
+    NB   [    16 ]
+
+  @DF-RHF Final Energy:  -227.83952042439887
+
+   => Energetics <=
+
+    Nuclear Repulsion Energy =            121.3503755651105109
+    One-Electron Energy =                -551.8762587151713888
+    Two-Electron Energy =                 202.6863627256619793
+    Total Energy =                       -227.8395204243988701
+
+Computation Completed
+
+
+Properties will be evaluated at   0.000000,   0.000000,   0.000000 [a0]
+
+Properties computed using the SCF density matrix
+
+
+ Multipole Moments:
+
+ ------------------------------------------------------------------------------------
+     Multipole            Electronic (a.u.)      Nuclear  (a.u.)        Total (a.u.)
+ ------------------------------------------------------------------------------------
+
+ L = 1.  Multiply by 2.5417464519 to convert [e a0] to [Debye]
+ Dipole X            :       -278.1145990          278.5532871            0.4386881
+ Dipole Y            :        -71.6612085           72.3982610            0.7370525
+ Dipole Z            :        -18.2315972           18.4122231            0.1806259
+ Magnitude           :                                                    0.8765383
+
+ ------------------------------------------------------------------------------------
+
+*** tstop() called on FahimsLaptop at Thu Dec 17 11:37:59 2026
+Module time:
+	user time   =     104.73 seconds =       1.75 minutes
+	system time =       5.45 seconds =       0.09 minutes
+	total time  =         11 seconds =       0.18 minutes
+Total time:
+	user time   =     336.68 seconds =       5.61 minutes
+	system time =      19.89 seconds =       0.33 minutes
+	total time  =         33 seconds =       0.55 minutes
+  Constructing Basis Sets for SAPT...
+
+   => Loading Basis Set <=
+
+    Name: (JUN-CC-PVDZ AUX)
+    Role: RIFIT
+    Keyword: DF_BASIS_SAPT
+    atoms 1, 5, 9, 13       entry C          line   100 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-ri.gbs 
+    atoms 2-3, 10-11        entry O          line   188 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-ri.gbs 
+    atoms 4, 6-8, 12, 14-16 entry H          line    30 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-ri.gbs 
+
+   => Loading Basis Set <=
+
+    Name: (JUN-CC-PVDZ AUX)
+    Role: JKFIT
+    Keyword: DF_BASIS_ELST
+    atoms 1, 5, 9, 13       entry C          line   146 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 2-3, 10-11        entry O          line   258 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 4, 6-8, 12, 14-16 entry H          line    70 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+
+
+  //>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>//
+  //               SAPT0               //
+  //<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<//
+
+
+*** tstart() called on FahimsLaptop
+*** at Thu Dec 17 11:37:59 2026
+
+        SAPT0  
+    Ed Hohenstein
+     6 June 2009
+
+      Orbital Information
+  --------------------------
+    NSO        =       184
+    NMO        =       184
+    NRI        =       632
+    NRI (Elst) =       816
+    NOCC A     =        16
+    NOCC B     =        16
+    FOCC A     =         0
+    FOCC B     =         0
+    NVIR A     =       168
+    NVIR B     =       168
+
+    Elst10,r            =    -0.005604943241 [Eh]
+    Exch10              =     0.000142927780 [Eh]
+    Exch10 (S^2)        =     0.000142907301 [Eh]
+
+    Maxiter = 50
+    CPHF R converge = 1.000000E-08
+
+    Iter     Energy [mEh]          dE [mEh]         Residual      Time [s]
+       1      -0.12916996       0.129169962     3.593933e-03             0
+       2      -0.14163991       0.012469944     1.629937e-03             0
+       3      -0.16611013       0.024470226     3.909749e-04             0
+       4      -0.16530223      -0.000807900     1.699541e-04             1
+       5      -0.16490886      -0.000393377     5.137951e-05             1
+       6      -0.16499799       0.000089136     1.804905e-05             1
+       7      -0.16504256       0.000044564     4.668531e-06             1
+       8      -0.16504294       0.000000384     1.375718e-06             1
+       9      -0.16503779      -0.000005148     2.823946e-07             1
+      10      -0.16503838       0.000000584     6.832299e-08             1
+      11      -0.16503848       0.000000100     1.609561e-08             1
+      12      -0.16503845      -0.000000022     4.612355e-09             1
+
+    CHF Iterations converged
+
+    Maxiter = 50
+    CPHF R converge = 1.000000E-08
+
+    Iter     Energy [mEh]          dE [mEh]         Residual      Time [s]
+       1      -0.12918756       0.129187562     3.594492e-03             0
+       2      -0.14165606       0.012468494     1.630058e-03             1
+       3      -0.16613229       0.024476238     3.910270e-04             1
+       4      -0.16532436      -0.000807938     1.699859e-04             1
+       5      -0.16493085      -0.000393508     5.139256e-05             1
+       6      -0.16502001       0.000089166     1.805520e-05             1
+       7      -0.16506459       0.000044580     4.670856e-06             1
+       8      -0.16506498       0.000000387     1.376337e-06             1
+       9      -0.16505983      -0.000005151     2.825514e-07             1
+      10      -0.16506041       0.000000584     6.837611e-08             2
+      11      -0.16506051       0.000000100     1.611206e-08             2
+      12      -0.16506049      -0.000000022     4.616335e-09             2
+
+    CHF Iterations converged
+
+    Ind20,r (A<-B)      =    -0.000165038453 [Eh]
+    Ind20,r (B<-A)      =    -0.000165060492 [Eh]
+    Ind20,r             =    -0.000330098945 [Eh]
+    Exch-Ind20,r (A<-B) =     0.000014482539 [Eh]
+    Exch-Ind20,r (B<-A) =     0.000014482429 [Eh]
+    Exch-Ind20,r        =     0.000028964968 [Eh]
+    Disp20              =    -0.000529995460 [Eh]
+    Disp20 (SS)         =    -0.000264997730 [Eh]
+    Disp20 (OS)         =    -0.000264997730 [Eh]
+    Exch-Disp20         =     0.000011144344 [Eh]
+    Exch-Disp20 (SS)    =     0.000006862347 [Eh]
+    Exch-Disp20 (OS)    =     0.000004281997 [Eh]
+
+    SAPT Results 
+  --------------------------------------------------------------------------------------------------------
+    Electrostatics                 -5.60494324 [mEh]      -3.51715498 [kcal/mol]     -14.71577645 [kJ/mol]
+      Elst10,r                     -5.60494324 [mEh]      -3.51715498 [kcal/mol]     -14.71577645 [kJ/mol]
+
+    Exchange                        0.14292778 [mEh]       0.08968854 [kcal/mol]       0.37525683 [kJ/mol]
+      Exch10                        0.14292778 [mEh]       0.08968854 [kcal/mol]       0.37525683 [kJ/mol]
+      Exch10(S^2)                   0.14290730 [mEh]       0.08967569 [kcal/mol]       0.37520307 [kJ/mol]
+
+    Induction                      -0.33182734 [mEh]      -0.20822480 [kcal/mol]      -0.87121257 [kJ/mol]
+      Ind20,r                      -0.33009895 [mEh]      -0.20714022 [kcal/mol]      -0.86667466 [kJ/mol]
+      Exch-Ind20,r                  0.02896497 [mEh]       0.01817579 [kcal/mol]       0.07604751 [kJ/mol]
+      delta HF,r (2)               -0.03069337 [mEh]      -0.01926038 [kcal/mol]      -0.08058543 [kJ/mol]
+
+    Dispersion                     -0.51885112 [mEh]      -0.32558399 [kcal/mol]      -1.36224342 [kJ/mol]
+      Disp20                       -0.52999546 [mEh]      -0.33257717 [kcal/mol]      -1.39150289 [kJ/mol]
+      Exch-Disp20                   0.01114434 [mEh]       0.00699318 [kcal/mol]       0.02925947 [kJ/mol]
+      Disp20 (SS)                  -0.26499773 [mEh]      -0.16628859 [kcal/mol]      -0.69575144 [kJ/mol]
+      Disp20 (OS)                  -0.26499773 [mEh]      -0.16628859 [kcal/mol]      -0.69575144 [kJ/mol]
+      Exch-Disp20 (SS)              0.00686235 [mEh]       0.00430619 [kcal/mol]       0.01801709 [kJ/mol]
+      Exch-Disp20 (OS)              0.00428200 [mEh]       0.00268699 [kcal/mol]       0.01124238 [kJ/mol]
+
+  Total HF                         -5.79384281 [mEh]      -3.63569125 [kcal/mol]     -15.21173219 [kJ/mol]
+  Total SAPT0                      -6.31269392 [mEh]      -3.96127524 [kcal/mol]     -16.57397561 [kJ/mol]
+
+  Special recipe for scaled SAPT0 (see Manual):
+    Electrostatics sSAPT0          -5.60494324 [mEh]      -3.51715498 [kcal/mol]     -14.71577645 [kJ/mol]
+    Exchange sSAPT0                 0.14292778 [mEh]       0.08968854 [kcal/mol]       0.37525683 [kJ/mol]
+    Induction sSAPT0               -0.33181489 [mEh]      -0.20821699 [kcal/mol]      -0.87117988 [kJ/mol]
+    Dispersion sSAPT0              -0.51884632 [mEh]      -0.32558098 [kcal/mol]      -1.36223084 [kJ/mol]
+  Total sSAPT0                     -6.31267668 [mEh]      -3.96126442 [kcal/mol]     -16.57393033 [kJ/mol]
+  --------------------------------------------------------------------------------------------------------
+
+*** tstop() called on FahimsLaptop at Thu Dec 17 11:38:57 2026
+Module time:
+	user time   =     643.02 seconds =      10.72 minutes
+	system time =      17.02 seconds =       0.28 minutes
+	total time  =         58 seconds =       0.97 minutes
+Total time:
+	user time   =     981.72 seconds =      16.36 minutes
+	system time =      36.94 seconds =       0.62 minutes
+	total time  =         91 seconds =       1.52 minutes
