@@ -1,0 +1,147 @@
+{
+  "n_rows": 28,
+  "n_dimers": 12,
+  "complete": true,
+  "convention": {
+    "rows_best_psi4_sapt0": 27,
+    "rows_identified": 17,
+    "min_separation_ratio": 1.0
+  },
+  "residual_by_component": {
+    "elst": {
+      "median_abs_residual": 0.0019080184047780835,
+      "max_abs_residual": 0.017358238581777208,
+      "worst_row": "BenzeneBenzenepipi@100"
+    },
+    "exch": {
+      "median_abs_residual": 0.015895500686328834,
+      "max_abs_residual": 0.03408057270479503,
+      "worst_row": "AcNH2Uracil@090"
+    },
+    "ind": {
+      "median_abs_residual": 0.010082539221735687,
+      "max_abs_residual": 0.03652696406978251,
+      "worst_row": "AcNH2Uracil@090"
+    },
+    "disp": {
+      "median_abs_residual": 0.0034766681653414233,
+      "max_abs_residual": 0.01700660649358987,
+      "worst_row": "UracilUracilpipi@100"
+    },
+    "total": {
+      "median_abs_residual": 0.0034768016025963355,
+      "max_abs_residual": 0.017007830698373638,
+      "worst_row": "UracilUracilpipi@100"
+    },
+    "hf": {
+      "median_abs_residual": 1.59664558754824e-07,
+      "max_abs_residual": 1.2242047848776139e-06,
+      "worst_row": "UracilUracilpipi@100"
+    }
+  },
+  "m1_floor_kcal": 0.064,
+  "m2_dispersion_mae_all_528": 0.067,
+  "apnet_over_residual": [
+    {
+      "stratum": "control",
+      "component": "disp",
+      "min": 7.708679342370279,
+      "median": 183.43317560536798
+    },
+    {
+      "stratum": "control",
+      "component": "elst",
+      "min": 110.10660425712874,
+      "median": 1130.0909765887925
+    },
+    {
+      "stratum": "control",
+      "component": "exch",
+      "min": 7.957781960263415,
+      "median": 230.49085898346095
+    },
+    {
+      "stratum": "control",
+      "component": "ind",
+      "min": 2.980640073563642,
+      "median": 19.91673026663604
+    },
+    {
+      "stratum": "control",
+      "component": "total",
+      "min": 1.3983704920019853,
+      "median": 509.3830473686641
+    },
+    {
+      "stratum": "dispersion_both_seen",
+      "component": "disp",
+      "min": 1.111210126141265,
+      "median": 388.2146520070747
+    },
+    {
+      "stratum": "dispersion_both_seen",
+      "component": "elst",
+      "min": 20.680802548827895,
+      "median": 61.30781151604734
+    },
+    {
+      "stratum": "dispersion_both_seen",
+      "component": "exch",
+      "min": 15.774372066410667,
+      "median": 232.7524455784314
+    },
+    {
+      "stratum": "dispersion_both_seen",
+      "component": "ind",
+      "min": 10.791857946322782,
+      "median": 19.667648979111128
+    },
+    {
+      "stratum": "dispersion_both_seen",
+      "component": "total",
+      "min": 78.56092682127428,
+      "median": 576.0624569028436
+    },
+    {
+      "stratum": "hbond_unseen",
+      "component": "disp",
+      "min": 6.751980358398629,
+      "median": 20.42131514717014
+    },
+    {
+      "stratum": "hbond_unseen",
+      "component": "elst",
+      "min": 1274.8863974599753,
+      "median": 3175.032174013042
+    },
+    {
+      "stratum": "hbond_unseen",
+      "component": "exch",
+      "min": 4.226550216725503,
+      "median": 135.87514001290032
+    },
+    {
+      "stratum": "hbond_unseen",
+      "component": "ind",
+      "min": 0.9022430155083481,
+      "median": 120.68852451086995
+    },
+    {
+      "stratum": "hbond_unseen",
+      "component": "total",
+      "min": 807.3128261685172,
+      "median": 2168.0785459215404
+    }
+  ],
+  "cost": {
+    "measured_hours": 1.84,
+    "predicted_hours_atom_model": 0.9,
+    "median_measured_over_predicted": 1.7249005603328202,
+    "basis_function_model": {
+      "a": 0.005044362939461097,
+      "p": 1.943649320646559,
+      "n_points": 28
+    },
+    "basis_model_median_abs_rel_error": 0.18362458477640858
+  }
+}

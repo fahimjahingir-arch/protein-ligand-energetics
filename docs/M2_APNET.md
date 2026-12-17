@@ -13,22 +13,32 @@ python scripts/run_m2.py
 
 ## The headline
 
-| component | MAE | bias | × the 0.064 floor | predict-zero MAE |
+| component | MAE | bias | floor | × its floor | predict-zero MAE |
 |---|---|---|---|---|
-| electrostatics | **0.997** | +0.871 | 15.6 | 5.292 |
-| exchange | 0.271 | −0.031 | 4.2 | 5.873 |
-| induction | 0.270 | +0.221 | 4.2 | 1.611 |
-| dispersion | **0.067** | −0.016 | **1.0** | 2.931 |
-| total | 1.172 | +1.045 | — | 3.955 |
+| electrostatics | **0.997** | +0.871 | 0.017 | 58.6 | 5.292 |
+| exchange | 0.271 | −0.031 | 0.034 | 8.0 | 5.873 |
+| induction | 0.270 | +0.221 | 0.037 | 7.3 | 1.611 |
+| dispersion | **0.067** | −0.016 | 0.017 | **3.9** | 2.931 |
+| total | 1.172 | +1.045 | 0.017 | 68.9 | 3.955 |
 
 AP-Net beats predicting zero by 3.4× on the total and 44× on dispersion, so the model is doing
 real work. Two things stand out beyond that.
 
-**Dispersion sits exactly on the systematic floor.** M1 measured the label-versus-Psi4 partition
-difference at 0.064 kcal/mol; AP-Net's dispersion MAE is 0.067, a factor of 1.05. Its dispersion
-prediction therefore cannot be distinguished from the ambiguity in the labels themselves — not
-"accurate to 0.067", but *as accurate as these labels can demonstrate*. Measuring it better needs
-better references, not a better model.
+**Correction (2026-12-17): the dispersion claim below is withdrawn.** This document originally
+reported that AP-Net's dispersion MAE of 0.067 "sits exactly on the systematic floor" of 0.064 and
+so could not be distinguished from ambiguity in the labels. That was wrong, and the error was in
+the floor rather than the measurement.
+
+0.064 is the **exchange** residual on a single dimer (PentanePentane, in M0). The label
+disagreement has two independent parts — a pure exchange↔induction partition, and a much smaller
+single-signed dispersion offset — so one number cannot stand for all four components. M3
+recomputed 28 rows and measured dispersion's own residual at a median of 0.0035 and a maximum of
+0.017. Against that, AP-Net's dispersion error is about **4× its floor** (and a median 30× the
+residual row by row), so the labels resolve it comfortably.
+
+Dispersion is still by far AP-Net's best component — 44× better than predicting zero, and the only
+one within a factor of five of the reference's own precision. It is simply not at the floor.
+See `docs/M3_REPRODUCTION.md`.
 
 **The error is a bias, not scatter.** The total's bias (+1.045) is 89% of its MAE (1.172), and
 electrostatics is +0.871 of 0.997. A positive error means a weaker predicted interaction, so

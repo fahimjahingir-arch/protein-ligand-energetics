@@ -1,0 +1,73 @@
+{
+  "n_rows": 28,
+  "n_dimers": 12,
+  "by_stratum": {
+    "hbond_unseen": {
+      "reason": "M2's strongest claim (issue #2): AP-Net misses the hydrogen-bonded dimers built from monomers absent from training by ~48% of the interaction energy. All four dimers in the unseen and one-monomer-seen hbond cells; 0.90x added because that is where the absolute miss is largest.",
+      "dimers": [
+        "AcOHAcOH",
+        "AcOHUracil",
+        "UracilUracilBP",
+        "AcNH2Uracil"
+      ],
+      "separations": [
+        "090",
+        "100",
+        "200"
+      ],
+      "n_rows": 12
+    },
+    "dispersion_both_seen": {
+      "reason": "M2's anomaly (issue #1): the worst relative error anywhere is dispersion with both monomers seen. If these labels are themselves soft, the anomaly is the labels'. All five dimers in the cell.",
+      "dimers": [
+        "BenzeneBenzenepipi",
+        "PyridinePyridinepipi",
+        "BenzenePyridinepipi",
+        "BenzeneEthene",
+        "PyridineEthene"
+      ],
+      "separations": [
+        "100",
+        "200"
+      ],
+      "n_rows": 10
+    },
+    "control": {
+      "reason": "Rows where AP-Net does well, so the residual is not measured only where the model fails: two pair-seen hydrogen bonds and the lowest-relative-error dispersion dimer in the set.",
+      "dimers": [
+        "MeOHMeOH",
+        "PeptideWater",
+        "UracilUracilpipi"
+      ],
+      "separations": [
+        "100",
+        "200"
+      ],
+      "n_rows": 6
+    }
+  },
+  "cost_model": {
+    "a": 3.5517099801265033,
+    "p": 1.1669206180226304,
+    "n_points": 3,
+    "fitted_on": [
+      {
+        "dimer_name": "WaterWater",
+        "n_atoms": 6,
+        "seconds": 30.63
+      },
+      {
+        "dimer_name": "MeOHPyridine",
+        "n_atoms": 17,
+        "seconds": 82.61
+      },
+      {
+        "dimer_name": "PentanePentane",
+        "n_atoms": 34,
+        "seconds": 239.4
+      }
+    ]
+  },
+  "predicted_total_hours": 0.9,
+  "threads": 12
+}

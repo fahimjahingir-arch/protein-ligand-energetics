@@ -103,23 +103,40 @@ class TestConfound:
 
 
 class TestComponentFloor:
-    def test_an_error_under_the_floor_does_not_count_as_a_finding(self):
-        """M1 measured a 0.064 kcal/mol label-partition difference; a component MAE below that
-        cannot be told apart from it."""
+    def test_an_error_under_every_floor_does_not_count_as_a_finding(self):
         lab = labels(8)
-        e = C.errors(predictions(lab, shift=0.01), lab)
-        out = C.component_claims(e)
+        out = C.component_claims(C.errors(predictions(lab, shift=0.005), lab))
         assert not out["clears_floor"].any()
         assert out["multiple_of_floor"].max() < 1
 
-    def test_an_error_well_over_the_floor_does(self):
+    def test_an_error_well_over_the_floors_does(self):
         lab = labels(8)
         out = C.component_claims(C.errors(predictions(lab, shift=0.5), lab))
         assert out["clears_floor"].all()
         assert out["multiple_of_floor"].min() > 7
 
-    def test_the_floor_is_the_value_m1_measured(self):
-        assert C.COMPONENT_FLOOR_KCAL == 0.064
+    def test_each_component_gets_its_own_floor(self):
+        """The bug this replaces: one floor for all four. 0.064 was the *exchange* residual on a
+        single dimer, and using it for dispersion overstated dispersion's floor by 5x, which made
+        M2 report a resolvable error as indistinguishable from label noise."""
+        assert set(C.COMPONENT_FLOOR_KCAL) == set(COMPONENTS)
+        assert C.COMPONENT_FLOOR_KCAL["disp"] < C.COMPONENT_FLOOR_KCAL["exch"]
+
+    def test_dispersion_at_m2s_measured_error_now_clears_its_floor(self):
+        """AP-Net's dispersion MAE was 0.067, against a floor of 0.017 rather than 0.064."""
+        lab = labels(8)
+        e = C.errors(predictions(lab), lab)
+        for c in COMPONENTS:
+            e[f"err_{c}"] = 0.067
+        out = C.component_claims(e).set_index("component")
+        assert bool(out.loc["disp", "clears_floor"]) is True
+        assert out.loc["disp", "multiple_of_floor"] == pytest.approx(0.067 / 0.017, rel=1e-6)
+
+    def test_a_missing_floor_is_refused_rather_than_defaulted(self):
+        """A shared fallback is exactly what produced the withdrawn claim."""
+        lab = labels(8)
+        with pytest.raises(KeyError, match="withdrawn"):
+            C.component_claims(C.errors(predictions(lab), lab), floors={"elst": 0.01})
 
 
 class TestClosure:
