@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from .provenance import expand_env
 from . import gate as G
 from . import probes as P
 
@@ -31,8 +32,8 @@ def run_m0(cfg: dict, out_dir: str | Path, *, reuse: bool = False) -> dict:
     raw_dir.mkdir(parents=True, exist_ok=True)
     repo_root = Path(cfg.get("repo_root", "."))
     use_wsl = bool(cfg.get("use_wsl", True))
-    psi4_python = cfg["psi4_python"]
-    apnet_python = cfg["apnet_python"]
+    psi4_python = expand_env(cfg["psi4_python"])
+    apnet_python = expand_env(cfg["apnet_python"])
     apnet_repo = cfg["apnet_repo"]
     dataset = cfg.get("dataset", "s66x8")
     pickle_path = f"{apnet_repo}/datasets/{dataset}/dimers.pkl"

@@ -5,18 +5,18 @@ Scratch directory: /tmp/
     Name: JUN-CC-PVDZ
     Role: ORBITAL
     Keyword: BASIS
-    atoms 1, 12                              entry N          line   198 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
-    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   164 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
-    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    36 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 1, 12                              entry N          line   198 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   164 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    36 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz.gbs 
 
    => Loading Basis Set <=
 
     Name: JUN-CC-PVDZ
     Role: ORBITAL
     Keyword: BASIS
-    atoms 1, 12                              entry N          line   198 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
-    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   164 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
-    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    36 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 1, 12                              entry N          line   198 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   164 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    36 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz.gbs 
 
 
   //>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>//
@@ -30,7 +30,7 @@ Scratch directory: /tmp/
     Onebody   basis highest AM E, G, H:  -, -, -
     Solid Harmonics ordering:            Gaussian
 
-*** tstart() called on FahimsLaptop
+*** tstart() called on <HOSTNAME>
 *** at Thu Dec 17 12:24:06 2026
 
    => Loading Basis Set <=
@@ -38,9 +38,9 @@ Scratch directory: /tmp/
     Name: JUN-CC-PVDZ
     Role: ORBITAL
     Keyword: BASIS
-    atoms 1, 12                              entry N          line   198 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
-    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   164 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
-    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    36 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 1, 12                              entry N          line   198 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   164 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    36 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz.gbs 
 
 
          ---------------------------------------------------------
@@ -121,9 +121,9 @@ Scratch directory: /tmp/
     Name: (JUN-CC-PVDZ AUX)
     Role: JKFIT
     Keyword: DF_BASIS_SCF
-    atoms 1, 12                              entry N          line   202 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
-    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   146 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
-    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    70 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 1, 12                              entry N          line   202 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   146 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    70 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
 
   ==> Integral Setup <==
 
@@ -327,7 +327,7 @@ Properties computed using the SCF density matrix
 
  ------------------------------------------------------------------------------------
 
-*** tstop() called on FahimsLaptop at Thu Dec 17 12:24:28 2026
+*** tstop() called on <HOSTNAME> at Thu Dec 17 12:24:28 2026
 Module time:
 	user time   =     207.38 seconds =       3.46 minutes
 	system time =      16.92 seconds =       0.28 minutes
@@ -348,7 +348,7 @@ Total time:
     Onebody   basis highest AM E, G, H:  -, -, -
     Solid Harmonics ordering:            Gaussian
 
-*** tstart() called on FahimsLaptop
+*** tstart() called on <HOSTNAME>
 *** at Thu Dec 17 12:24:28 2026
 
    => Loading Basis Set <=
@@ -356,9 +356,9 @@ Total time:
     Name: JUN-CC-PVDZ
     Role: ORBITAL
     Keyword: BASIS
-    atoms 1, 12                              entry N          line   198 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
-    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   164 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
-    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    36 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 1, 12                              entry N          line   198 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   164 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    36 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz.gbs 
 
 
          ---------------------------------------------------------
@@ -439,9 +439,9 @@ Total time:
     Name: (JUN-CC-PVDZ AUX)
     Role: JKFIT
     Keyword: DF_BASIS_SCF
-    atoms 1, 12                              entry N          line   202 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
-    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   146 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
-    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    70 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 1, 12                              entry N          line   202 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   146 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    70 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
 
   ==> Integral Setup <==
 
@@ -644,7 +644,7 @@ Properties computed using the SCF density matrix
 
  ------------------------------------------------------------------------------------
 
-*** tstop() called on FahimsLaptop at Thu Dec 17 12:24:44 2026
+*** tstop() called on <HOSTNAME> at Thu Dec 17 12:24:44 2026
 Module time:
 	user time   =     163.18 seconds =       2.72 minutes
 	system time =      10.57 seconds =       0.18 minutes
@@ -665,7 +665,7 @@ Total time:
     Onebody   basis highest AM E, G, H:  -, -, -
     Solid Harmonics ordering:            Gaussian
 
-*** tstart() called on FahimsLaptop
+*** tstart() called on <HOSTNAME>
 *** at Thu Dec 17 12:24:44 2026
 
    => Loading Basis Set <=
@@ -673,9 +673,9 @@ Total time:
     Name: JUN-CC-PVDZ
     Role: ORBITAL
     Keyword: BASIS
-    atoms 1, 12                              entry N          line   198 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
-    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   164 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
-    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    36 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 1, 12                              entry N          line   198 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   164 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz.gbs 
+    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    36 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz.gbs 
 
 
          ---------------------------------------------------------
@@ -756,9 +756,9 @@ Total time:
     Name: (JUN-CC-PVDZ AUX)
     Role: JKFIT
     Keyword: DF_BASIS_SCF
-    atoms 1, 12                              entry N          line   202 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
-    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   146 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
-    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    70 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 1, 12                              entry N          line   202 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   146 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    70 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
 
   ==> Integral Setup <==
 
@@ -961,7 +961,7 @@ Properties computed using the SCF density matrix
 
  ------------------------------------------------------------------------------------
 
-*** tstop() called on FahimsLaptop at Thu Dec 17 12:25:03 2026
+*** tstop() called on <HOSTNAME> at Thu Dec 17 12:25:03 2026
 Module time:
 	user time   =     198.46 seconds =       3.31 minutes
 	system time =      13.29 seconds =       0.22 minutes
@@ -977,18 +977,18 @@ Total time:
     Name: (JUN-CC-PVDZ AUX)
     Role: RIFIT
     Keyword: DF_BASIS_SAPT
-    atoms 1, 12                              entry N          line   144 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-ri.gbs 
-    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   100 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-ri.gbs 
-    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    30 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-ri.gbs 
+    atoms 1, 12                              entry N          line   144 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz-ri.gbs 
+    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   100 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz-ri.gbs 
+    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    30 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz-ri.gbs 
 
    => Loading Basis Set <=
 
     Name: (JUN-CC-PVDZ AUX)
     Role: JKFIT
     Keyword: DF_BASIS_ELST
-    atoms 1, 12                              entry N          line   202 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
-    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   146 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
-    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    70 file /home/fahimresearch/githero/b3/envs/psi4/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 1, 12                              entry N          line   202 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 2, 4, 6, 8, 10, 13, 15, 17, 19, 21 entry C          line   146 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
+    atoms 3, 5, 7, 9, 11, 14, 16, 18, 20, 22 entry H          line    70 file <PSI4_ENV>/share/psi4/basis/jun-cc-pvdz-jkfit.gbs 
 
 
   //>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>//
@@ -996,7 +996,7 @@ Total time:
   //<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<//
 
 
-*** tstart() called on FahimsLaptop
+*** tstart() called on <HOSTNAME>
 *** at Thu Dec 17 12:25:04 2026
 
         SAPT0  
@@ -1106,7 +1106,7 @@ Total time:
   Total sSAPT0                     -0.42886124 [mEh]      -0.26911449 [kcal/mol]      -1.12597504 [kJ/mol]
   --------------------------------------------------------------------------------------------------------
 
-*** tstop() called on FahimsLaptop at Thu Dec 17 12:27:27 2026
+*** tstop() called on <HOSTNAME> at Thu Dec 17 12:27:27 2026
 Module time:
 	user time   =    1494.48 seconds =      24.91 minutes
 	system time =      49.15 seconds =       0.82 minutes

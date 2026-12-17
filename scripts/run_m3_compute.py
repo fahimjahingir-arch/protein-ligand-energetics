@@ -46,7 +46,7 @@ def main() -> None:
         if args.limit is not None and done >= args.limit:
             break
         geom = OUT / "inputs" / f"row{rec.row}.psi4"
-        exported, _ = P.run_probe(cfg["apnet_python"], "export_dimer",
+        exported, _ = P.run_probe(expand_env(cfg["apnet_python"]), "export_dimer",
                                   ["--pickle", pickle_wsl, "--row", str(rec.row),
                                    "--out", P.to_wsl_path(repo_root / geom)], cwd=repo_root)
         if not exported.get("ok"):
@@ -61,7 +61,7 @@ def main() -> None:
 
         started = time.time()
         local, raw = P.run_probe(
-            cfg["psi4_python"], "psi4_sapt0",
+            expand_env(cfg["psi4_python"]), "psi4_sapt0",
             ["--geometry", f"file:{P.to_wsl_path(repo_root / geom)}",
              "--threads", str(cfg["threads"]), "--memory", str(cfg["memory"]),
              "--output", P.to_wsl_path(repo_root / OUT / "outputs" / f"row{rec.row}.out"),

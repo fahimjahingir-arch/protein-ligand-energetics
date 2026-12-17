@@ -4,8 +4,11 @@
 # results/m3/subset.csv and committed) before any of it is computed, so the choice cannot drift
 # toward rows that turn out to reproduce well.
 use_wsl: true
-psi4_python: /home/fahimresearch/githero/b3/envs/psi4/bin/python
-apnet_python: /home/fahimresearch/githero/b3/envs/apnet/bin/python
+# Interpreter paths are addressed through ${PLE_ENVS}, the directory holding the psi4 and
+# apnet environments, so no machine's layout or user name is committed. Set it before
+# running, e.g. PLE_ENVS=/home/you/envs.
+psi4_python: ${PLE_ENVS}/psi4/bin/python
+apnet_python: ${PLE_ENVS}/apnet/bin/python
 # Run-time download location, expressed through ${PLE_RAW} as in the M1 configs; the WSL path
 # is derived from it by the runner.
 apnet_repo: ${PLE_RAW}/src/zachglick-AP-Net-e477fff

@@ -2,8 +2,11 @@
 # environments are ~3.5 GB together and the AP-Net source is 33 MB, so none of it is
 # committed. Both interpreters are reached through WSL, because Psi4 has no Windows build.
 use_wsl: true
-psi4_python: /home/fahimresearch/githero/b3/envs/psi4/bin/python
-apnet_python: /home/fahimresearch/githero/b3/envs/apnet/bin/python
+# Interpreter paths are addressed through ${PLE_ENVS}, the directory holding the psi4 and
+# apnet environments, so no machine's layout or user name is committed. Set it before
+# running, e.g. PLE_ENVS=/home/you/envs.
+psi4_python: ${PLE_ENVS}/psi4/bin/python
+apnet_python: ${PLE_ENVS}/apnet/bin/python
 apnet_repo: /mnt/c/Users/Fahim/AppData/Local/GITHERO/data/protein-ligand-energetics/raw/src/zachglick-AP-Net-e477fff
 scratch_dir: /tmp
 dataset: s66x8
